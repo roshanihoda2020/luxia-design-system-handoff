@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxia Design System Preview</title>
+    <link rel="stylesheet" href="../tokens/luxia-design-system.css" />
+    <link rel="stylesheet" href="./preview.css" />
+</head>
+
+<body>
+    <main class="preview-shell">
+        <h1 class="preview-title luxia-heading-h2">Luxia Design System Preview</h1>
+        <p class="preview-note">Preview page for testing only. Figma remains the visual and interaction source of truth.
+        </p>
+        <div class="preview-warning">
+            This preview shows the documented Luxia component coverage. Exact visual matching must be verified in Figma
+            Dev Mode. Any missing gradients, dimensions, or component-specific values must not be invented.
+        </div>
+
+        <section class="preview-section" id="foundations">
+            <h2 class="luxia-heading-h3">1. Foundations</h2>
+            <p class="section-note">All swatches below use canonical Luxia variables only.</p>
+
+            <h3 class="luxia-heading-h4">Official color tokens</h3>
+            <div class="swatch-grid">
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-brand-primary);"></div>
+                    <div class="swatch-label">Primary - var(--luxia-brand-primary)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-brand-primary-dark);"></div>
+                    <div class="swatch-label">Primary Dark - var(--luxia-brand-primary-dark)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-brand-secondary-light);"></div>
+                    <div class="swatch-label">Secondary Light - var(--luxia-brand-secondary-light)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-brand-terziary);"></div>
+                    <div class="swatch-label">Terziary - var(--luxia-brand-terziary)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-brand-tertiary);"></div>
+                    <div class="swatch-label">Tertiary alias - var(--luxia-brand-tertiary)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-text-black);"></div>
+                    <div class="swatch-label">Black - var(--luxia-text-black)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-text-breadcrumbs);"></div>
+                    <div class="swatch-label">Breadcrumbs - var(--luxia-text-breadcrumbs)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-data-yellow);"></div>
+                    <div class="swatch-label">Data Yellow - var(--luxia-data-yellow)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-surface-background);"></div>
+                    <div class="swatch-label">Background - var(--luxia-surface-background)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-surface-subtle);"></div>
+                    <div class="swatch-label">Surface Subtle - var(--luxia-surface-subtle)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-feedback-success);"></div>
+                    <div class="swatch-label">Success - var(--luxia-feedback-success)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-feedback-warning-error);"></div>
+                    <div class="swatch-label">Warning/Error - var(--luxia-feedback-warning-error)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-70);"></div>
+                    <div class="swatch-label">SL70 - var(--luxia-purple-sl-70)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-60);"></div>
+                    <div class="swatch-label">SL60 - var(--luxia-purple-sl-60)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-50);"></div>
+                    <div class="swatch-label">SL50 - var(--luxia-purple-sl-50)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-40);"></div>
+                    <div class="swatch-label">SL40 - var(--luxia-purple-sl-40)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-30);"></div>
+                    <div class="swatch-label">SL30 - var(--luxia-purple-sl-30)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-20);"></div>
+                    <div class="swatch-label">SL20 - var(--luxia-purple-sl-20)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-purple-sl-10);"></div>
+                    <div class="swatch-label">SL10 - var(--luxia-purple-sl-10)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-70);"></div>
+                    <div class="swatch-label">T70 - var(--luxia-blue-t-70)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-60);"></div>
+                    <div class="swatch-label">T60 - var(--luxia-blue-t-60)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-50);"></div>
+                    <div class="swatch-label">T50 - var(--luxia-blue-t-50)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-40);"></div>
+                    <div class="swatch-label">T40 - var(--luxia-blue-t-40)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-30);"></div>
+                    <div class="swatch-label">T30 - var(--luxia-blue-t-30)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-20);"></div>
+                    <div class="swatch-label">T20 - var(--luxia-blue-t-20)</div>
+                </article>
+                <article class="swatch">
+                    <div class="swatch-chip" style="background: var(--luxia-blue-t-10);"></div>
+                    <div class="swatch-label">T10 - var(--luxia-blue-t-10)</div>
+                </article>
+            </div>
+
+            <h3 class="luxia-heading-h4">Gradient / missing visual tokens</h3>
+            <div class="preview-callout">
+                No official gradient token is currently documented in the canonical CSS. If Fancy Factory uses gradients
+                in Figma, add them only after checking Figma Dev Mode.
+            </div>
+
+            <h3 class="luxia-heading-h4">Typography samples</h3>
+            <div class="preview-grid preview-grid-2">
+                <div class="preview-card luxia-display-h1">Display H1 40 ExtraBold</div>
+                <div class="preview-card luxia-heading-h2">H2 32 Bold</div>
+                <div class="preview-card luxia-heading-h3">H3 24 Bold</div>
+                <div class="preview-card luxia-heading-h4">H4 20 SemiBold</div>
+                <div class="preview-card luxia-body-large">Body Large 18 Regular</div>
+                <div class="preview-card luxia-body-medium">Body Medium 16 Regular</div>
+                <div class="preview-card luxia-body-small">Body Small 14 Regular</div>
+                <div class="preview-card luxia-label-caption">Placeholder 14 Italic / Label 12 SemiBold</div>
+            </div>
+
+            <h3 class="luxia-heading-h4">Spacing scale</h3>
+            <div class="spacing-scale">
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 8px; height: 40px;"></div><span
+                        class="luxia-label-caption">8</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 12px; height: 40px;"></div><span
+                        class="luxia-label-caption">12</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 16px; height: 40px;"></div><span
+                        class="luxia-label-caption">16</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 24px; height: 40px;"></div><span
+                        class="luxia-label-caption">24</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 32px; height: 40px;"></div><span
+                        class="luxia-label-caption">32</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 40px; height: 40px;"></div><span
+                        class="luxia-label-caption">40</span>
+                </div>
+                <div class="spacing-item">
+                    <div class="spacing-bar" style="width: 48px; height: 40px;"></div><span
+                        class="luxia-label-caption">48</span>
+                </div>
+            </div>
+
+            <h3 class="luxia-heading-h4">Radius examples</h3>
+            <div class="radius-row">
+                <div class="radius-box" style="border-radius: 4px;">4</div>
+                <div class="radius-box" style="border-radius: 8px;">8</div>
+                <div class="radius-box" style="border-radius: 12px;">12</div>
+                <div class="radius-box" style="border-radius: 16px;">16</div>
+                <div class="radius-box" style="border-radius: 24px;">24</div>
+                <div class="radius-box" style="border-radius: 50%;">50%</div>
+            </div>
+
+            <h3 class="luxia-heading-h4">Shadow examples</h3>
+            <div class="shadow-row">
+                <div class="shadow-box" style="box-shadow: var(--luxia-shadow-xs);">XS</div>
+                <div class="shadow-box" style="box-shadow: var(--luxia-shadow-sm);">SM</div>
+                <div class="shadow-box" style="box-shadow: var(--luxia-shadow-md);">MD</div>
+                <div class="shadow-box" style="box-shadow: var(--luxia-shadow-lg);">LG</div>
+                <div class="shadow-box" style="box-shadow: var(--luxia-shadow-xl);">XL</div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="buttons-breadcrumbs">
+            <h2 class="luxia-heading-h3">2. Buttons and breadcrumbs</h2>
+            <div class="component-matrix">
+                <div class="matrix-card">
+                    <div class="matrix-label">primary</div>
+                    <div class="matrix-state">default</div>
+                    <button class="luxia-button luxia-button--primary" type="button">Primary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">primary</div>
+                    <div class="matrix-state">hover preview</div>
+                    <button class="luxia-button luxia-button--primary is-hover-preview" type="button">Primary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">primary</div>
+                    <div class="matrix-state">active preview</div>
+                    <button class="luxia-button luxia-button--primary is-active-preview" type="button">Primary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">primary</div>
+                    <div class="matrix-state">disabled</div>
+                    <button class="luxia-button luxia-button--primary" type="button" disabled>Primary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">secondary</div>
+                    <div class="matrix-state">default</div><button class="luxia-button luxia-button--secondary"
+                        type="button">Secondary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">secondary</div>
+                    <div class="matrix-state">hover preview</div><button
+                        class="luxia-button luxia-button--secondary is-hover-preview" type="button">Secondary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">secondary</div>
+                    <div class="matrix-state">active preview</div><button
+                        class="luxia-button luxia-button--secondary is-active-preview" type="button">Secondary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">secondary</div>
+                    <div class="matrix-state">disabled</div><button class="luxia-button luxia-button--secondary"
+                        type="button" disabled>Secondary</button>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tertiary</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">ghost</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">onlyIcon</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder icon-only">Documented in specs, CSS visual value needs Figma Dev
+                        Mode.</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">chat</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">alert</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tertiaryAlert</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">back</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">secondaryIcon</div>
+                    <div class="matrix-state">default</div>
+                    <div class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev Mode.
+                    </div>
+                </div>
+            </div>
+            <div class="preview-card" style="margin-top: var(--luxia-space-md);">
+                <h3 class="luxia-heading-h4">Complete button matrix</h3>
+                <div class="table-wrap">
+                    <table class="luxia-table">
+                        <thead>
+                            <tr>
+                                <th>Variant</th>
+                                <th>Default</th>
+                                <th>Hover preview</th>
+                                <th>Active preview</th>
+                                <th>Disabled</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>primary</td>
+                                <td><button class="luxia-button luxia-button--primary" type="button">Primary</button>
+                                </td>
+                                <td><button class="luxia-button luxia-button--primary is-hover-preview"
+                                        type="button">Primary</button></td>
+                                <td><button class="luxia-button luxia-button--primary is-active-preview"
+                                        type="button">Primary</button></td>
+                                <td><button class="luxia-button luxia-button--primary" type="button"
+                                        disabled>Primary</button></td>
+                            </tr>
+                            <tr>
+                                <td>secondary</td>
+                                <td><button class="luxia-button luxia-button--secondary"
+                                        type="button">Secondary</button></td>
+                                <td><button class="luxia-button luxia-button--secondary is-hover-preview"
+                                        type="button">Secondary</button></td>
+                                <td><button class="luxia-button luxia-button--secondary is-active-preview"
+                                        type="button">Secondary</button></td>
+                                <td><button class="luxia-button luxia-button--secondary" type="button"
+                                        disabled>Secondary</button></td>
+                            </tr>
+                            <tr>
+                                <td>tertiary</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>ghost</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>onlyIcon</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>chat</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>alert</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>tertiaryAlert</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>back</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                            <tr>
+                                <td>secondaryIcon</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                                <td class="documented-placeholder">Documented in specs, CSS visual value needs Figma Dev
+                                    Mode.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="preview-card" style="margin-top: var(--luxia-space-md);">
+                <nav class="luxia-breadcrumbs breadcrumbs-stack" aria-label="Breadcrumb">
+                    <div class="breadcrumbs-row"><span class="breadcrumb-label">inactive label</span><span
+                            class="breadcrumb-label breadcrumb-current">active label</span></div>
+                    <div class="breadcrumbs-row"><span>Home</span><span>/</span><span>Projects</span><span>/</span><span
+                            class="luxia-breadcrumbs__item--active">Current page</span></div>
+                    <div class="breadcrumbs-row">
+                        <span>Home</span><span>/</span><span>Workspace</span><span>/</span><span
+                            class="luxia-breadcrumbs__item--active">Complete breadcrumbs</span>
+                    </div>
+                    <div class="breadcrumbs-row"><span>Chat</span><span>/</span><span
+                            class="luxia-breadcrumbs__item--active">Chat breadcrumbs</span></div>
+                </nav>
+            </div>
+        </section>
+
+        <section class="preview-section" id="forms">
+            <h2 class="luxia-heading-h3">3. Forms</h2>
+            <div class="preview-grid preview-grid-2">
+                <div class="form-col">
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Text input default</span>
+                        <input class="luxia-input" type="text" placeholder="Type here" />
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Text input filled</span>
+                        <input class="luxia-input" type="text" value="Filled value" />
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Search input</span>
+                        <input class="luxia-input" type="search" placeholder="Search" />
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Select/dropdown input</span>
+                        <input class="luxia-input" type="text" placeholder="Select option" />
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Suggestion state</span>
+                        <input class="luxia-input" type="text" placeholder="Suggested format" />
+                        <span class="luxia-field__hint">Suggestion: use project-name_v2</span>
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Filled state</span>
+                        <input class="luxia-input" type="text" value="Filled value" />
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Error state</span>
+                        <input class="luxia-input" type="text" aria-invalid="true" value="Bad value" />
+                        <span class="luxia-field__error">Error: this value is not valid.</span>
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Disabled state</span>
+                        <input class="luxia-input" type="text" value="Locked field" disabled />
+                        <span class="help-text">Reason: controlled by permissions.</span>
+                    </label>
+                    <label class="luxia-field">
+                        <span class="luxia-field__label">Description textarea-style example</span>
+                        <textarea class="luxia-input" rows="4" placeholder="Textarea-style example"></textarea>
+                    </label>
+                </div>
+                <div class="form-col">
+                    <div class="preview-card">
+                        <p class="luxia-field__label">Checkbox variants</p>
+                        <label class="luxia-choice"><input type="checkbox" /> Unselected without label</label>
+                        <label class="luxia-choice"><input type="checkbox" /> Unselected with label</label>
+                        <label class="luxia-choice"><input type="checkbox" checked /> Selected without label</label>
+                        <label class="luxia-choice"><input type="checkbox" checked /> Selected with label</label>
+                    </div>
+                    <div class="preview-card">
+                        <p class="luxia-field__label">Radio variants</p>
+                        <label class="luxia-choice"><input type="radio" name="preview-radio" /> Unselected without
+                            label</label>
+                        <label class="luxia-choice"><input type="radio" name="preview-radio" /> Unselected with
+                            label</label>
+                        <label class="luxia-choice"><input type="radio" name="preview-radio" checked /> Selected without
+                            label</label>
+                        <label class="luxia-choice"><input type="radio" name="preview-radio" checked /> Selected with
+                            label</label>
+                    </div>
+                    <div class="preview-card">
+                        <p class="luxia-field__label">Toggle variants</p>
+                        <div class="preview-toggle-row">
+                            <span class="toggle-group"><button class="luxia-toggle" type="button" aria-checked="true"
+                                    aria-label="Active toggle"></button><span>active</span></span>
+                            <span class="toggle-group"><button class="luxia-toggle" type="button" aria-checked="false"
+                                    aria-label="Inactive toggle"></button><span>inactive</span></span>
+                            <span class="toggle-group"><button class="luxia-toggle" type="button" aria-checked="false"
+                                    aria-label="Disabled toggle" disabled></button><span>disabled</span></span>
+                        </div>
+                    </div>
+                    <div class="preview-card">
+                        <p class="luxia-field__label">Dropdown closed/open mockup</p>
+                        <div class="luxia-dropdown">
+                            <div class="luxia-dropdown__trigger">Closed dropdown</div>
+                        </div>
+                        <div class="luxia-dropdown" style="margin-top: var(--luxia-space-sm);">
+                            <div class="luxia-dropdown__trigger">Open dropdown</div>
+                            <div class="luxia-dropdown__menu">
+                                <div>Option 1</div>
+                                <div>Option 2</div>
+                                <div>Option 3</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="tooltips">
+            <h2 class="luxia-heading-h3">4. Tooltips</h2>
+            <div class="component-matrix">
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltipDataSource</div>
+                    <div class="matrix-state">context: data source</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltip2aDocument</div>
+                    <div class="matrix-state">context: document</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltipProjectDashboard</div>
+                    <div class="matrix-state">context: project dashboard</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltipVA</div>
+                    <div class="matrix-state">context: VA</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltipInsights</div>
+                    <div class="matrix-state">context: insights</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+                <div class="matrix-card">
+                    <div class="matrix-label">tooltip1Variant5Chat</div>
+                    <div class="matrix-state">context: chat variant5</div>
+                    <div class="preview-row">
+                        <div class="icon-placeholder">i</div><span class="documented-placeholder">closed/icon-only
+                            state</span>
+                    </div>
+                    <div class="luxia-tooltip">open/bubble state</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="cards-tiles">
+            <h2 class="luxia-heading-h3">5. Cards and tiles</h2>
+            <div class="component-matrix">
+                <article class="luxia-card matrix-card">
+                    <div class="matrix-label">Card with CTA</div>
+                    <div class="matrix-anatomy">header / body / actions / indicators</div>
+                    <p class="luxia-body-small">Card content for CTA pattern.</p><button
+                        class="luxia-button luxia-button--primary" type="button">CTA</button>
+                </article>
+                <article class="luxia-card matrix-card">
+                    <div class="matrix-label">Card last action</div>
+                    <div class="matrix-anatomy">header / body / actions / indicators</div>
+                    <p class="luxia-body-small">Last action: Updated 2 hours ago.</p>
+                </article>
+                <article class="luxia-card luxia-card--dark matrix-card">
+                    <div class="matrix-label">Card light</div>
+                    <div class="matrix-anatomy">header / body / actions / indicators</div>
+                    <p class="luxia-body-small">Static sample against dark card style.</p>
+                </article>
+                <article class="luxia-tile matrix-card">
+                    <div class="matrix-label">Info tile</div>
+                    <div class="matrix-anatomy">header / body / actions / indicators</div><strong>12 active
+                        items</strong>
+                </article>
+                <article class="luxia-card matrix-card">
+                    <div class="matrix-label">Project tile/card</div>
+                    <div class="matrix-anatomy">header / body / actions / indicators</div>
+                    <p class="luxia-body-small">Project: Constellation Alpha</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="preview-section" id="badges">
+            <h2 class="luxia-heading-h3">6. Badges</h2>
+            <div class="preview-row">
+                <span class="luxia-badge">Badge unselected</span>
+                <span class="luxia-badge"><span class="icon-placeholder">i</span> Badge unselected with icon</span>
+                <span class="luxia-badge luxia-badge--selected">Badge selected</span>
+                <span class="luxia-badge luxia-badge--selected"><span class="icon-placeholder">i</span> Badge selected
+                    with icon</span>
+                <span class="luxia-badge luxia-badge--info">Informational badge</span>
+            </div>
+        </section>
+
+        <section class="preview-section" id="sidebar">
+            <h2 class="luxia-heading-h3">7. Sidebar / navigation</h2>
+            <div class="sidebar-preview luxia-sidebar" style="padding: var(--luxia-space-md); max-width: 320px;">
+                <div class="sidebar-logo">Logo placeholder</div>
+                <div class="sidebar-badge">Badge sidebar</div>
+                <div class="luxia-sidebar__nav-item">Home page</div>
+                <div class="luxia-sidebar__nav-item">User &amp; permission</div>
+                <div class="luxia-sidebar__nav-item">Datasource</div>
+                <div class="luxia-sidebar__nav-item">Notifications</div>
+                <div class="luxia-sidebar__nav-item luxia-sidebar__nav-item--active">Tools gallery</div>
+                <div class="luxia-sidebar__nav-item">Settings</div>
+                <div class="luxia-sidebar__nav-item">Support</div>
+                <div class="sidebar-footer">Avatar/user area</div>
+            </div>
+            <div class="preview-grid preview-grid-2" style="margin-top: var(--luxia-space-md);">
+                <div class="matrix-card">Nav item default</div>
+                <div class="matrix-card hover-sim">Nav item hover preview</div>
+                <div class="matrix-card active-sim">Nav item active</div>
+                <div class="matrix-card disabled-sim">Nav item disabled</div>
+                <div class="matrix-card">Avatar</div>
+                <div class="matrix-card">Complete sidebar</div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="chat">
+            <h2 class="luxia-heading-h3">8. Chat components</h2>
+            <div class="chat-grid">
+                <div class="luxia-card"><strong>Constellation bar</strong>
+                    <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
+                            class="luxia-badge">Constellation: Orion</span><span class="luxia-badge">Context:
+                            Database</span></div>
+                </div>
+                <div class="luxia-card"><strong>VA info panel</strong>
+                    <p class="luxia-body-small">Assistant: Luxia VA / Status: Active</p>
+                </div>
+                <div class="luxia-chat-bar"><input class="luxia-chat-input" type="text"
+                        value="Chat input bar sample" /><button class="luxia-button luxia-button--primary"
+                        type="button">Send</button></div>
+                <div class="luxia-card"><strong>Dropdown chat</strong>
+                    <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
+                            class="luxia-badge">Narrative</span><span class="luxia-badge">Chart</span><span
+                            class="luxia-badge">Standard</span><span class="luxia-badge">Deep</span></div>
+                </div>
+                <div class="preview-card"><strong>PDF/CSV response types</strong>
+                    <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
+                            class="luxia-badge">Narrative</span><span class="luxia-badge">Chart</span><span
+                            class="luxia-badge">Open</span></div>
+                </div>
+                <div class="preview-card"><strong>Database response types</strong>
+                    <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
+                            class="luxia-badge">Standard</span><span class="luxia-badge">Deep</span><span
+                            class="luxia-badge">Open</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="tables">
+            <h2 class="luxia-heading-h3">9. Tables</h2>
+            <div class="table-wrap">
+                <table class="luxia-table">
+                    <thead>
+                        <tr>
+                            <th>File name</th>
+                            <th>File type</th>
+                            <th>File size</th>
+                            <th>Status</th>
+                            <th class="luxia-table__cta">CTA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="luxia-truncate">product-catalog-q3.pdf</td>
+                            <td>PDF</td>
+                            <td>2.4 MB</td>
+                            <td><span class="luxia-badge">Ready</span></td>
+                            <td class="luxia-table__cta">
+                                <div class="table-actions"><button class="luxia-button luxia-button--secondary"
+                                        type="button">View</button><button class="luxia-button luxia-button--danger"
+                                        type="button">Delete</button></div>
+                            </td>
+                        </tr>
+                        <tr class="table-row-hover">
+                            <td>faq-export.csv</td>
+                            <td>CSV</td>
+                            <td>480 KB</td>
+                            <td><span class="luxia-badge luxia-badge--info">Pending</span></td>
+                            <td class="luxia-table__cta">
+                                <div class="table-actions"><button class="luxia-button luxia-button--secondary"
+                                        type="button">View</button><button class="luxia-button luxia-button--danger"
+                                        type="button">Delete</button></div>
+                            </td>
+                        </tr>
+                        <tr class="table-row-selected">
+                            <td>knowledge-base-notes.docx</td>
+                            <td>DOCX</td>
+                            <td>1.1 MB</td>
+                            <td><span class="luxia-badge">Ready</span></td>
+                            <td class="luxia-table__cta">
+                                <div class="table-actions"><button class="luxia-button luxia-button--secondary"
+                                        type="button">View</button><button class="luxia-button luxia-button--danger"
+                                        type="button">Delete</button></div>
+                            </td>
+                        </tr>
+                        <tr class="table-empty-row">
+                            <td colspan="5">Empty state table - add the first item here.</td>
+                        </tr>
+                        <tr>
+                            <td class="luxia-truncate">a-very-long-file-name-that-needs-truncation-and-tooltip-notes.txt
+                            </td>
+                            <td>TXT</td>
+                            <td>96 KB</td>
+                            <td><span class="luxia-badge">Ready</span></td>
+                            <td class="luxia-table__cta">Truncated cell with tooltip note</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="preview-section" id="tabs">
+            <h2 class="luxia-heading-h3">10. Tabs</h2>
+            <div class="preview-grid">
+                <div>
+                    <p class="luxia-field__label">Constellation tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected" type="button">Data
+                            tables</button><button class="luxia-tab" type="button">Knowledge base</button><button
+                            class="luxia-tab" type="button">Metrics</button></div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Constellation PDF tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected" type="button">Knowledge
+                            base</button><button class="luxia-tab" type="button">PDF files</button><button
+                            class="luxia-tab" type="button">Crawler</button></div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Galaxy tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected" type="button">Virtual
+                            assistant</button><button class="luxia-tab" type="button">Costellazioni</button><button
+                            class="luxia-tab" type="button">Chat</button></div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Data source tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected" type="button">Data
+                            base</button><button class="luxia-tab" type="button">CSV</button><button class="luxia-tab"
+                            type="button">PDF</button></div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Slim tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected"
+                            type="button">Default</button><button class="luxia-tab" type="button">Variant2</button>
+                    </div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Users tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected"
+                            type="button">Users</button><button class="luxia-tab" type="button">Roles</button><button
+                            class="luxia-tab" type="button">Access level</button></div>
+                </div>
+                <div>
+                    <p class="luxia-field__label">Filter tabs</p>
+                    <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected"
+                            type="button">Default</button><button class="luxia-tab"
+                            type="button">Variant2</button><button class="luxia-tab" type="button">Variant3</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="drag-drop">
+            <h2 class="luxia-heading-h3">11. Drag &amp; Drop</h2>
+            <div class="drag-grid">
+                <div class="luxia-drag-drop"><strong>Default state</strong><span>Drag and Drop here JPG or PNG
+                        format.</span><span class="help-text">Accepted formats: JPG, PNG</span></div>
+                <div class="luxia-drag-drop luxia-drag-drop--compact"><strong>Compact state</strong><span>Select
+                        file</span><span class="help-text">Accepted formats: JPG, PNG</span></div>
+                <div class="luxia-drag-drop luxia-drag-drop--uploaded"><strong>Uploaded
+                        state</strong><span>upload-result.pdf uploaded</span><span class="help-text">Accepted formats:
+                        JPG, PNG</span></div>
+                <div class="luxia-drag-drop luxia-drag-drop--error"><strong>Error state</strong><span>Error: file format
+                        not supported.</span><span class="help-text">Explicit error text: use JPG or PNG.</span></div>
+            </div>
+        </section>
+
+        <section class="preview-section" id="stepper">
+            <h2 class="luxia-heading-h3">12. Stepper</h2>
+            <div class="luxia-stepper luxia-stepper-five">
+                <div class="luxia-stepper__step luxia-stepper__step--completed">
+                    <div class="luxia-stepper__indicator">1</div><span class="luxia-label-caption">Completed</span>
+                </div>
+                <div class="luxia-stepper__step luxia-stepper__step--active">
+                    <div class="luxia-stepper__indicator">2</div><span class="luxia-label-caption">Active</span>
+                </div>
+                <div class="luxia-stepper__step luxia-stepper__step--disabled">
+                    <div class="luxia-stepper__indicator">3</div><span class="luxia-label-caption">Not reached</span>
+                </div>
+                <div class="luxia-stepper__step luxia-stepper__step--disabled">
+                    <div class="luxia-stepper__indicator">4</div><span class="luxia-label-caption">Not reached</span>
+                </div>
+                <div class="luxia-stepper__step luxia-stepper__step--disabled">
+                    <div class="luxia-stepper__indicator">5</div><span class="luxia-label-caption">Not reached</span>
+                </div>
+            </div>
+            <div class="stepper-connector-note">Connector line preview only - exact spacing must be verified in Figma.
+            </div>
+        </section>
+
+        <section class="preview-section" id="popup-overlay">
+            <h2 class="luxia-heading-h3">13. Popup / Overlay preview</h2>
+            <div class="preview-grid preview-grid-2">
+                <article class="luxia-popup popup-static">
+                    <header class="luxia-popup__header">
+                        <h3 class="luxia-heading-h4">Informational popup</h3>
+                    </header>
+                    <div class="luxia-popup__body">
+                        <p class="luxia-body-medium">Static popup card sample.</p>
+                    </div>
+                    <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
+                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary button</button></footer>
+                </article>
+                <article class="luxia-popup popup-static">
+                    <header class="luxia-popup__header">
+                        <h3 class="luxia-heading-h4">Default popup</h3>
+                    </header>
+                    <div class="luxia-popup__body">
+                        <p class="luxia-body-medium">Header, body, footer anatomy.</p>
+                    </div>
+                    <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
+                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary button</button></footer>
+                </article>
+                <article class="luxia-popup popup-static">
+                    <header class="luxia-popup__header">
+                        <h3 class="luxia-heading-h4">Creation popup</h3>
+                    </header>
+                    <div class="luxia-popup__body">
+                        <p class="luxia-body-medium">Creation flow preview.</p>
+                    </div>
+                    <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
+                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary button</button></footer>
+                </article>
+                <article class="overlay-mockup">
+                    <div class="overlay-backdrop">Backdrop</div>
+                    <div class="overlay-card"><strong>Full-screen overlay mockup</strong>
+                        <p class="luxia-body-small">Overlay dimensions and behavior must be verified in Figma.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="preview-section" id="qa-checklist">
+            <h2 class="luxia-heading-h3">14. QA checklist section</h2>
+            <ul class="checklist luxia-body-small">
+                <li><label><input type="checkbox" checked disabled /> CSS file loaded correctly</label></li>
+                <li><label><input type="checkbox" checked disabled /> Colors match official tokens</label></li>
+                <li><label><input type="checkbox" checked disabled /> Typography uses Nunito</label></li>
+                <li><label><input type="checkbox" checked disabled /> Components use canonical Luxia classes</label>
+                </li>
+                <li><label><input type="checkbox" checked disabled /> No legacy CSS imported</label></li>
+                <li><label><input type="checkbox" checked disabled /> Figma still required for final exact QA</label>
+                </li>
+            </ul>
+        </section>
+
+        <section class="preview-section" id="exactness-qa">
+            <h2 class="luxia-heading-h3">15. Exactness QA against Fancy Factory</h2>
+            <ul class="checklist luxia-body-small">
+                <li>Compare buttons against Figma</li>
+                <li>Compare sidebar against Figma</li>
+                <li>Compare cards/tiles against Figma</li>
+                <li>Compare dropdown open states against Figma</li>
+                <li>Compare popup/overlay dimensions against Figma</li>
+                <li>Check whether gradients exist in Figma and add official gradient tokens only if confirmed</li>
+                <li>Check #5E77EB conflict against official #30214E</li>
+                <li>Confirm all states: default, hover, active, disabled, selected, error, loading</li>
+            </ul>
+        </section>
+    </main>
+</body>
+
+</html>
