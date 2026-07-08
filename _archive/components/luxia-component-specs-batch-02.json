@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "name": "Luxia / Fancy Factory Component Specs — Batch 02",
+    "source_documents": [
+      "Badge.pdf",
+      "Drag & Drop.pdf",
+      "Indicatori di avanzamento.pdf",
+      "PopUp & Overlay.pdf",
+      "Tabelle.pdf",
+      "Tabs.pdf"
+    ],
+    "status": "Remaining application component documentation extracted from Fancy Factory design-system pages.",
+    "note": "Use Figma Dev Mode/source file for exact dimensions, spacing, and final visual values."
+  },
+  "components": {
+    "badge": {
+      "description": "Compact visual labels used to communicate state, category, or selection.",
+      "components": [
+        "badge",
+        "informationalBadge"
+      ],
+      "properties": {
+        "selected": [
+          "true",
+          "false"
+        ],
+        "icon": [
+          "true",
+          "false"
+        ]
+      },
+      "variants": [
+        "unselectedWithoutIcon",
+        "unselectedWithIcon",
+        "selectedWithoutIcon",
+        "selectedWithIcon",
+        "informationalBadge"
+      ],
+      "rules": [
+        "Badge text must be short and direct, ideally max 2–3 words or a number.",
+        "Badge colors must be used consistently with the same meaning across the platform.",
+        "Use badges with restraint to avoid visual noise."
+      ]
+    },
+    "dragDrop": {
+      "description": "File upload area used in upload flows. Supports drag-and-drop and manual file selection.",
+      "variants": [
+        "default",
+        "compact"
+      ],
+      "states": [
+        "default",
+        "uploaded",
+        "error"
+      ],
+      "rules": [
+        "Always specify accepted file formats before upload.",
+        "Provide immediate visual feedback while a file is dragged over the area.",
+        "Error messages must explain the problem and how to fix it, not only say file invalid."
+      ],
+      "contentExamples": [
+        "Drag and Drop here JPG or PNG format.",
+        "Select file",
+        "Not supported file"
+      ]
+    },
+    "progressIndicators": {
+      "description": "Progress indicators guide the user through multi-step processes.",
+      "component": "stepper",
+      "contexts": [
+        "Galaxy creation",
+        "Constellation creation",
+        "Data source creation",
+        "Virtual assistant creation"
+      ],
+      "states": [
+        "completed",
+        "active",
+        "notReached"
+      ],
+      "anatomy": [
+        "numericIndicator",
+        "stepLabel",
+        "connectionLine"
+      ],
+      "rules": [
+        "Use a maximum of 5 steps.",
+        "Every step must have a short descriptive label.",
+        "Only completed steps are navigable.",
+        "Future/not reached steps are not clickable."
+      ]
+    },
+    "popupOverlay": {
+      "description": "Contextual interruption components shown above main content.",
+      "types": [
+        "informational",
+        "default",
+        "creationPopup",
+        "screenOverlay"
+      ],
+      "anatomy": [
+        "header",
+        "body",
+        "footer",
+        "backdrop"
+      ],
+      "rules": [
+        "Use popup only when the information or action requires immediate attention.",
+        "Every popup must have a clear primary action.",
+        "Confirmation popups should be used for destructive or important irreversible actions only.",
+        "Do not stack popups. Use a multi-step overlay with stepper for complex flows."
+      ],
+      "behavior": {
+        "informational": "Can be closed by X or clicking outside.",
+        "confirmation": "Backdrop should not dismiss if confirmation is required.",
+        "screenOverlay": "Full-screen overlay for complex multi-step flows."
+      }
+    },
+    "tables": {
+      "description": "Structured data display components built from header, rows, cells, and CTA column.",
+      "anatomy": [
+        "columnHeader",
+        "dataRow",
+        "cell",
+        "ctaColumn"
+      ],
+      "states": [
+        "default",
+        "hover",
+        "selected",
+        "empty"
+      ],
+      "rules": [
+        "Always sort by the most relevant column for the context.",
+        "Always handle empty state with descriptive text and a CTA to add the first item.",
+        "Row actions such as edit/delete must be consistently placed, generally at the right side.",
+        "Truncate long cell text with ellipsis and show full text in tooltip on hover.",
+        "All CTAs must be placed in the last column on the right."
+      ],
+      "cellContent": [
+        "text",
+        "badge",
+        "icons",
+        "buttons",
+        "otherComponents"
+      ]
+    },
+    "tabs": {
+      "description": "Horizontal navigation between related content sections without leaving the page.",
+      "families": {
+        "constellationTabs": [
+          "Data tables",
+          "Knowledge base",
+          "Extra content files",
+          "Relationship",
+          "Metrics",
+          "Instructions",
+          "Default message"
+        ],
+        "constellationPdfTabs": [
+          "Knowledge base",
+          "PDF files",
+          "Crawler",
+          "Instructions",
+          "Default message"
+        ],
+        "galaxyTabs": [
+          "Virtual assistant",
+          "Costellazioni",
+          "Chat"
+        ],
+        "dataSourceTabs": [
+          "Data base",
+          "CSV",
+          "PDF"
+        ],
+        "slimTabs": [
+          "Default",
+          "Variant2"
+        ],
+        "usersTabs": [
+          "Users",
+          "Roles",
+          "Access level"
+        ],
+        "filterTabs": [
+          "Default",
+          "Variant2",
+          "Variant3"
+        ]
+      },
+      "states": [
+        "default",
+        "selected"
+      ],
+      "rules": [
+        "Use the correct tab family for the context.",
+        "Use a maximum of 7 tabs per group.",
+        "Only one tab can be selected at a time in a group.",
+        "Labels should be short, descriptive, and ideally 1–2 words."
+      ]
+    }
+  }
+}

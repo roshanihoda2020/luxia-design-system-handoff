@@ -1,0 +1,526 @@
+{
+    "meta": {
+        "name": "Luxia / Fancy Factory Component Specs",
+        "status": "Canonical merged component documentation",
+        "source_documents": [
+            "Schede & Tile.pdf",
+            "Toggle.pdf",
+            "Tooltips.pdf",
+            "Variant5.pdf",
+            "Bottoni.pdf",
+            "Buttons.pdf",
+            "Buttons-1.pdf",
+            "Chat.pdf",
+            "Checkboxes & Radio.png",
+            "Dropdown.pdf",
+            "Frame 427318275.pdf",
+            "Inputs & Form.pdf",
+            "Menu & Sidebar.pdf",
+            "Note e documentazione.pdf",
+            "Badge.pdf",
+            "Drag & Drop.pdf",
+            "Indicatori di avanzamento.pdf",
+            "PopUp & Overlay.pdf",
+            "Tabelle.pdf",
+            "Tabs.pdf"
+        ],
+        "note": "Apply Fancy Factory documented rules only. Use Figma Dev Mode/source file for exact dimensions, spacing, visual behavior, and interaction patterns.",
+        "verification_todo": "Some component pages mention Primary #5E77EB while official Colors foundation defines Primary #30214E. Do NOT replace #30214E with #5E77EB unless confirmed in Figma/Fancy Factory source."
+    },
+    "sourceOfTruth": {
+        "foundations": [
+            "tokens/luxia-design-system.css",
+            "tokens/luxia-official-foundations.json"
+        ],
+        "components": "components/luxia-component-specs.json",
+        "documentation": "docs/luxia-design-system-handoff.md",
+        "figma": "Figma source file and Dev Mode for exact component measurements and prototype behavior"
+    },
+    "components": {
+        "buttons": {
+            "description": "Main interactive actions in Luxia. Variants communicate priority.",
+            "variants": [
+                "primary",
+                "secondary",
+                "tertiary",
+                "ghost",
+                "onlyIcon",
+                "chat",
+                "alert",
+                "tertiaryAlert",
+                "back",
+                "secondaryIcon"
+            ],
+            "states": [
+                "default",
+                "hover",
+                "disabled",
+                "active"
+            ],
+            "rules": [
+                "Primary is used for the main action in a context, ideally once per screen/context.",
+                "Secondary supports or offers an alternative to the primary action.",
+                "Only-icon buttons must be paired with a tooltip.",
+                "Danger/destructive actions use Warning/Error.",
+                "Disabled actions must communicate why they are unavailable."
+            ],
+            "notes": [
+                "Some button documentation references Primary #5E77EB, while the Colors foundation defines Primary #30214E. Keep this as a verification TODO."
+            ]
+        },
+        "breadcrumbs": {
+            "description": "Hierarchical path indicator for current page.",
+            "variants": [
+                "labelInactive",
+                "labelActive",
+                "breadcrumbsComplete",
+                "breadcrumbsChat"
+            ],
+            "states": [
+                "active",
+                "inactive"
+            ],
+            "rules": [
+                "Inactive breadcrumb labels are clickable.",
+                "Active breadcrumb label shows current location and is not clickable."
+            ]
+        },
+        "toggle": {
+            "description": "Binary on/off control for settings and configuration.",
+            "variants": [
+                "active",
+                "inactive"
+            ],
+            "states": [
+                "active",
+                "inactive"
+            ],
+            "rules": [
+                "Use only for binary choices.",
+                "Toggle applies the change immediately.",
+                "Always use with a descriptive label.",
+                "If the action has major consequences, add a confirmation message."
+            ],
+            "notes": [
+                "Toggle active documentation references #5E77EB; verify against official primary color."
+            ]
+        },
+        "checkboxes": {
+            "description": "Independent multiple-selection control.",
+            "variants": [
+                "unselectedWithoutLabel",
+                "unselectedWithLabel",
+                "selectedWithoutLabel",
+                "selectedWithLabel"
+            ],
+            "properties": {
+                "selected": [
+                    "true",
+                    "false"
+                ],
+                "label": [
+                    "yes",
+                    "no"
+                ]
+            },
+            "rules": [
+                "Use checkbox for multiple independent selections.",
+                "Prefer label usage in descriptive/form contexts.",
+                "Never use radio where multiple selections are allowed."
+            ]
+        },
+        "radio": {
+            "description": "Exclusive single-selection control.",
+            "variants": [
+                "unselectedWithoutLabel",
+                "unselectedWithLabel",
+                "selectedWithoutLabel",
+                "selectedWithLabel"
+            ],
+            "properties": {
+                "selected": [
+                    "true",
+                    "false"
+                ],
+                "label": [
+                    "yes",
+                    "no"
+                ]
+            },
+            "rules": [
+                "Use radio for one exclusive choice in a group.",
+                "Selecting one option deselects the others.",
+                "If there are fewer than five options, prefer radio over dropdown where space allows."
+            ]
+        },
+        "tooltips": {
+            "description": "Contextual help that appears on hover/tap and disappears when focus moves.",
+            "families": [
+                "tooltipDataSource",
+                "tooltip2aDocument",
+                "tooltipProjectDashboard",
+                "tooltipVA",
+                "tooltipInsights",
+                "tooltip1Variant5Chat"
+            ],
+            "rules": [
+                "Use the correct tooltip family for the context.",
+                "Keep tooltip text short and direct.",
+                "Do not hide critical information in tooltips.",
+                "If the content is too long, use a popover or help section instead."
+            ],
+            "important_variants": {
+                "tooltipDataSource": [
+                    "defaultIconOnly",
+                    "variant2IconWithBubble"
+                ],
+                "tooltip2aDocument": [
+                    "defaultDocumentIconOnly",
+                    "variant2IconWithBubble"
+                ],
+                "tooltipProjectDashboard": [
+                    "typeDatabase",
+                    "typeFile",
+                    "typeConstellation",
+                    "typeDashboard",
+                    "openTrue",
+                    "openFalse"
+                ],
+                "tooltipVA": [
+                    "typeWhatsapp",
+                    "typeVOIP",
+                    "typeLandingPage",
+                    "openFirstTrueFalse",
+                    "openSecondTrueFalse"
+                ],
+                "tooltipInsights": [
+                    "closed",
+                    "open"
+                ],
+                "tooltip1Variant5Chat": [
+                    "chatSpecificVariant"
+                ]
+            }
+        },
+        "cardsTiles": {
+            "description": "Container components for grouped information. One card equals one entity.",
+            "variants": [
+                "cardWithCTA",
+                "cardLastAction",
+                "cardLight",
+                "infoTile",
+                "tileProject"
+            ],
+            "anatomy": [
+                "header",
+                "body",
+                "actions",
+                "indicators"
+            ],
+            "rules": [
+                "One card must represent one clear entity.",
+                "Actions must be contextual and relevant.",
+                "Cards of the same type must keep the same structure for scanability."
+            ]
+        },
+        "dropdown": {
+            "description": "Selection components with open/closed states.",
+            "variants": [
+                "dropdownBase",
+                "dropdownWithSearch",
+                "dropdownSlim"
+            ],
+            "properties": {
+                "dropdownBase": {
+                    "color": [
+                        "dark",
+                        "light"
+                    ],
+                    "open": [
+                        "true",
+                        "false"
+                    ],
+                    "icon": [
+                        "true",
+                        "false"
+                    ]
+                },
+                "dropdownWithSearch": {
+                    "open": [
+                        "true",
+                        "false"
+                    ],
+                    "selected": [
+                        "true",
+                        "false"
+                    ]
+                },
+                "dropdownSlim": {
+                    "state": [
+                        "open",
+                        "closed"
+                    ]
+                }
+            },
+            "rules": [
+                "Use radio buttons for fewer than five options if space allows.",
+                "Use searchable dropdown for more than 8-10 options.",
+                "Dropdown must always have a descriptive label."
+            ]
+        },
+        "inputsForms": {
+            "description": "Fields for user data entry, search, and structured selection.",
+            "variants": [
+                "textInput",
+                "search",
+                "selectDropdown"
+            ],
+            "states": [
+                "default",
+                "suggestion",
+                "filled",
+                "error",
+                "disabled"
+            ],
+            "rules": [
+                "Every field must have a label or descriptive placeholder.",
+                "Error states must include an explicit message explaining how to fix the issue.",
+                "Disabled fields must communicate why they are disabled."
+            ]
+        },
+        "menuSidebar": {
+            "description": "Main application navigation, always present.",
+            "parts": [
+                "sidebarBadge",
+                "navItem",
+                "avatar",
+                "completeSidebar"
+            ],
+            "navItemStates": [
+                "default",
+                "hover",
+                "active",
+                "disabled"
+            ],
+            "rules": [
+                "Never remove the sidebar from the interface.",
+                "Always highlight the active navigation item.",
+                "Use sidebar badges only for notifications or required user actions."
+            ]
+        },
+        "chat": {
+            "description": "Conversational AI interface components.",
+            "parts": [
+                "constellationBar",
+                "virtualAssistantInfo",
+                "chatInputBar",
+                "chatResponseTypeDropdown"
+            ],
+            "rules": [
+                "The active AI context must always be visible.",
+                "The user must know which constellation and virtual assistant are active.",
+                "Response type selection guides AI output and must match data source context.",
+                "Always show a loading indicator while AI processes a response."
+            ],
+            "responseTypes": {
+                "pdfCsv": [
+                    "narrative",
+                    "chart",
+                    "open"
+                ],
+                "database": [
+                    "standard",
+                    "deep",
+                    "open"
+                ]
+            }
+        },
+        "badge": {
+            "description": "Compact visual labels used to communicate state, category, or selection.",
+            "components": [
+                "badge",
+                "informationalBadge"
+            ],
+            "properties": {
+                "selected": [
+                    "true",
+                    "false"
+                ],
+                "icon": [
+                    "true",
+                    "false"
+                ]
+            },
+            "variants": [
+                "unselectedWithoutIcon",
+                "unselectedWithIcon",
+                "selectedWithoutIcon",
+                "selectedWithIcon",
+                "informationalBadge"
+            ],
+            "rules": [
+                "Badge text must be short and direct, ideally max 2-3 words or a number.",
+                "Badge colors must be used consistently with the same meaning across the platform.",
+                "Use badges with restraint to avoid visual noise."
+            ]
+        },
+        "dragDrop": {
+            "description": "File upload area used in upload flows. Supports drag-and-drop and manual file selection.",
+            "variants": [
+                "default",
+                "compact"
+            ],
+            "states": [
+                "default",
+                "uploaded",
+                "error"
+            ],
+            "rules": [
+                "Always specify accepted file formats before upload.",
+                "Provide immediate visual feedback while a file is dragged over the area.",
+                "Error messages must explain the problem and how to fix it, not only say file invalid."
+            ],
+            "contentExamples": [
+                "Drag and Drop here JPG or PNG format.",
+                "Select file",
+                "Not supported file"
+            ]
+        },
+        "progressIndicators": {
+            "description": "Progress indicators guide the user through multi-step processes.",
+            "component": "stepper",
+            "contexts": [
+                "Galaxy creation",
+                "Constellation creation",
+                "Data source creation",
+                "Virtual assistant creation"
+            ],
+            "states": [
+                "completed",
+                "active",
+                "notReached"
+            ],
+            "anatomy": [
+                "numericIndicator",
+                "stepLabel",
+                "connectionLine"
+            ],
+            "rules": [
+                "Use a maximum of 5 steps.",
+                "Every step must have a short descriptive label.",
+                "Only completed steps are navigable.",
+                "Future/not reached steps are not clickable."
+            ]
+        },
+        "popupOverlay": {
+            "description": "Contextual interruption components shown above main content.",
+            "types": [
+                "informational",
+                "default",
+                "creationPopup",
+                "screenOverlay"
+            ],
+            "anatomy": [
+                "header",
+                "body",
+                "footer",
+                "backdrop"
+            ],
+            "rules": [
+                "Use popup only when the information or action requires immediate attention.",
+                "Every popup must have a clear primary action.",
+                "Confirmation popups should be used for destructive or important irreversible actions only.",
+                "Do not stack popups. Use a multi-step overlay with stepper for complex flows."
+            ],
+            "behavior": {
+                "informational": "Can be closed by X or clicking outside.",
+                "confirmation": "Backdrop should not dismiss if confirmation is required.",
+                "screenOverlay": "Full-screen overlay for complex multi-step flows."
+            }
+        },
+        "tables": {
+            "description": "Structured data display components built from header, rows, cells, and CTA column.",
+            "anatomy": [
+                "columnHeader",
+                "dataRow",
+                "cell",
+                "ctaColumn"
+            ],
+            "states": [
+                "default",
+                "hover",
+                "selected",
+                "empty"
+            ],
+            "rules": [
+                "Always sort by the most relevant column for the context.",
+                "Always handle empty state with descriptive text and a CTA to add the first item.",
+                "Row actions such as edit/delete must be consistently placed, generally at the right side.",
+                "Truncate long cell text with ellipsis and show full text in tooltip on hover.",
+                "All CTAs must be placed in the last column on the right."
+            ],
+            "cellContent": [
+                "text",
+                "badge",
+                "icons",
+                "buttons",
+                "otherComponents"
+            ]
+        },
+        "tabs": {
+            "description": "Horizontal navigation between related content sections without leaving the page.",
+            "families": {
+                "constellationTabs": [
+                    "Data tables",
+                    "Knowledge base",
+                    "Extra content files",
+                    "Relationship",
+                    "Metrics",
+                    "Instructions",
+                    "Default message"
+                ],
+                "constellationPdfTabs": [
+                    "Knowledge base",
+                    "PDF files",
+                    "Crawler",
+                    "Instructions",
+                    "Default message"
+                ],
+                "galaxyTabs": [
+                    "Virtual assistant",
+                    "Costellazioni",
+                    "Chat"
+                ],
+                "dataSourceTabs": [
+                    "Data base",
+                    "CSV",
+                    "PDF"
+                ],
+                "slimTabs": [
+                    "Default",
+                    "Variant2"
+                ],
+                "usersTabs": [
+                    "Users",
+                    "Roles",
+                    "Access level"
+                ],
+                "filterTabs": [
+                    "Default",
+                    "Variant2",
+                    "Variant3"
+                ]
+            },
+            "states": [
+                "default",
+                "selected"
+            ],
+            "rules": [
+                "Use the correct tab family for the context.",
+                "Use a maximum of 7 tabs per group.",
+                "Only one tab can be selected at a time in a group.",
+                "Labels should be short, descriptive, and ideally 1-2 words."
+            ]
+        }
+    }
+}

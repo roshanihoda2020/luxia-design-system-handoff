@@ -2,26 +2,35 @@
 
 This is the component inventory to give to the developer and to use as your Figma cleanup checklist.
 
-## Foundation source of truth
+## Canonical implementation files
 
-Use these files as the official source of truth for foundations:
-- `tokens/luxia-official-foundations.css`
-- `tokens/luxia-official-foundations.json`
-- `docs/official-foundations-summary.md`
+Use these files as the primary implementation source:
+- `tokens/luxia-design-system.css`
+- `components/luxia-component-specs.json`
+- `docs/luxia-design-system-handoff.md`
 
-These official files must be used for:
-- Colors
-- Typography
-- Spacing
-- Radius
-- Grid
-- Shadows
-- Logo rules
-- Icon rules
+Keep `tokens/luxia-official-foundations.json` as the official raw foundation-token reference.
 
-Legacy backup only (do not use as primary source):
-- `tokens/luxia-tokens.css`
-- `tokens/luxia-tokens.json`
+Archived split files are kept in `_archive/` for history only and are not primary implementation sources.
+
+## Documentation status
+
+Documented component families:
+- Buttons and breadcrumbs
+- Toggle
+- Checkboxes and radio
+- Tooltips
+- Cards and tiles
+- Dropdowns
+- Inputs and forms
+- Menu and sidebar
+- Chat components
+- Badge
+- Drag & Drop
+- Progress indicators / Stepper
+- PopUp & Overlay
+- Tables
+- Tabs
 
 ## Foundations
 - Logo

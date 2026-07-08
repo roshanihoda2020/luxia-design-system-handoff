@@ -1,69 +1,33 @@
 # Luxia / Fancy Factory Design System Handoff
 
-This package includes the official Fancy Factory foundations and the original Luxia draft token files.
+This repository is consolidated into a clean, developer-ready handoff package.
 
-## Source of truth
+## Primary files to use
 
-Use these files as the primary foundation source of truth:
+- `tokens/luxia-design-system.css`
+- `components/luxia-component-specs.json`
+- `docs/luxia-design-system-handoff.md`
 
-- `tokens/luxia-official-foundations.css`
-- `tokens/luxia-official-foundations.json`
-- `docs/official-foundations-summary.md`
+Keep `tokens/luxia-official-foundations.json` as the official raw foundation-token reference.
 
-For implementation, these official files define the foundation rules for:
-- colors
-- typography
-- spacing
-- radius
-- grid
-- shadows
-- logo rules
-- icon rules
+## Figma remains source of truth for
 
-## Legacy backup files (do not use as primary source)
-
-Keep these files as draft/legacy backup references only:
-
-- `tokens/luxia-tokens.css`
-- `tokens/luxia-tokens.json`
-
-## What this package contains
-
-- `tokens/luxia-official-foundations.json`
-  Official, framework-neutral foundation tokens.
-
-- `tokens/luxia-official-foundations.css`
-  Official CSS variables and utility mappings for foundation use.
-
-- `docs/official-foundations-summary.md`
-  Human-readable summary of official foundations and verification notes.
-
-- `tokens/luxia-tokens.json`
-  Legacy draft token backup (kept for history/comparison).
-
-- `tokens/luxia-tokens.css`
-  Legacy draft CSS token backup (kept for history/comparison).
-
-- `components/component-inventory.md`
-  Component checklist aligned with the official foundation sources.
-
-## Important note
-
-This package does not replace the Figma source file.  
-Figma remains the visual and interaction source of truth for component-level details.
-
-Before production development, verify in Figma Dev Mode:
-- component states
-- responsive behavior
+- exact component dimensions
+- exact spacing inside components
 - prototype interactions
+- hover/click behavior
+- overlays
+- smart animations
+- final visual QA
 
-## Recommended Figma organization
+## Implementation policy
 
-Create/keep these pages:
+- Apply only Fancy Factory rules already documented in this repository.
+- Do not use legacy/archive files as primary implementation sources.
+- Use `_archive/` only for historical reference.
 
-1. `00 Cover / Handoff`
-2. `01 Foundations`
-3. `02 Shared Components`
-4. `03 Application Components`
-5. `04 Prototype Flows`
-6. `05 Developer Notes`
+## Verification TODO
+
+Some component pages mention `Primary #5E77EB`, while the official Colors foundation defines Primary as `#30214E`.
+
+Do NOT replace `#30214E` with `#5E77EB` unless confirmed by the Figma source or Fancy Factory.

@@ -1,0 +1,592 @@
+/* Luxia / Fancy Factory - Canonical Design System CSS
+   Consolidated from official foundations and component starter batches.
+   Figma source and Dev Mode remain the visual and interaction source of truth.
+*/
+
+:root {
+    /* Brand colors */
+    --luxia-brand-primary: #30214E;
+    --luxia-brand-primary-dark: #281B41;
+    --luxia-brand-secondary-light: #8F63EB;
+    /* 'terziary' preserves Fancy Factory source wording; 'tertiary' is the English alias. */
+    --luxia-brand-terziary: #96DBFB;
+    --luxia-brand-tertiary: #96DBFB;
+
+    /* Text / utility colors */
+    --luxia-text-black: #000000;
+    --luxia-text-breadcrumbs: #697077;
+    --luxia-data-yellow: #FFCC00;
+
+    /* Surfaces */
+    --luxia-surface-background: #FFFFFF;
+    --luxia-surface-subtle: #FAFDFF;
+
+    /* Feedback */
+    --luxia-feedback-success: #05AA3E;
+    --luxia-feedback-warning-error: #F75050;
+
+    /* Purple scale */
+    --luxia-purple-sl-70: #30214E;
+    --luxia-purple-sl-60: #7752C4;
+    --luxia-purple-sl-50: #8F63EB;
+    --luxia-purple-sl-40: #A27DEE;
+    --luxia-purple-sl-30: #B497F2;
+    --luxia-purple-sl-20: #C7B1F5;
+    --luxia-purple-sl-10: #DACBF8;
+
+    /* Blue scale */
+    --luxia-blue-t-70: #4B6E7E;
+    --luxia-blue-t-60: #6492A7;
+    --luxia-blue-t-50: #96DBFB;
+    --luxia-blue-t-40: #A8E1FC;
+    --luxia-blue-t-30: #B9E7FC;
+    --luxia-blue-t-20: #CBEDFD;
+    --luxia-blue-t-10: #EEF9FE;
+
+    /* Typography */
+    --luxia-font-family: Nunito, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --luxia-font-size-display-h1: 40px;
+    --luxia-font-size-heading-h2: 32px;
+    --luxia-font-size-heading-h3: 24px;
+    --luxia-font-size-heading-h4: 20px;
+    --luxia-font-size-body-large: 18px;
+    --luxia-font-size-body-medium: 16px;
+    --luxia-font-size-body-small: 14px;
+    --luxia-font-size-label-caption: 12px;
+    --luxia-font-weight-regular: 400;
+    --luxia-font-weight-semibold: 600;
+    --luxia-font-weight-bold: 700;
+    --luxia-font-weight-extrabold: 800;
+
+    /* Spacing */
+    --luxia-space-xs: 8px;
+    --luxia-space-sm: 12px;
+    --luxia-space-md: 16px;
+    --luxia-space-lg: 24px;
+    --luxia-space-xl: 32px;
+    --luxia-space-2xl: 40px;
+    --luxia-space-3xl: 48px;
+
+    /* Radius */
+    --luxia-radius-none: 0;
+    --luxia-radius-xs: 4px;
+    --luxia-radius-sm: 8px;
+    --luxia-radius-md: 12px;
+    --luxia-radius-lg: 16px;
+    --luxia-radius-xl: 24px;
+    --luxia-radius-full: 50%;
+
+    /* Grid */
+    --luxia-grid-desktop-screen: 1920px;
+    --luxia-grid-desktop-content: 1640px;
+    --luxia-grid-desktop-columns: 12;
+    --luxia-grid-desktop-gutter: 24px;
+    --luxia-grid-desktop-side-margin: 48px;
+    --luxia-grid-desktop-top-padding: 48px;
+
+    /* Shadows */
+    --luxia-shadow-xs: 0 1px 2px rgba(48, 33, 78, 0.05);
+    --luxia-shadow-sm: 0 2px 8px rgba(48, 33, 78, 0.08);
+    --luxia-shadow-md: 0 4px 16px rgba(48, 33, 78, 0.10);
+    --luxia-shadow-lg: 0 8px 24px rgba(48, 33, 78, 0.12);
+    --luxia-shadow-xl: 0 16px 48px rgba(48, 33, 78, 0.16);
+}
+
+/* Typography utility classes */
+.luxia-display-h1 {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-display-h1);
+    font-weight: var(--luxia-font-weight-extrabold);
+}
+
+.luxia-heading-h2 {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-heading-h2);
+    font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-heading-h3 {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-heading-h3);
+    font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-heading-h4 {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-heading-h4);
+    font-weight: var(--luxia-font-weight-semibold);
+}
+
+.luxia-body-large {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-large);
+    font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-body-medium {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-medium);
+    font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-body-small {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+    font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-label-caption {
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-semibold);
+}
+
+/* Batch 01 component starter styles */
+.luxia-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--luxia-space-xs);
+    min-height: 40px;
+    padding: 0 var(--luxia-space-lg);
+    border: 1px solid transparent;
+    border-radius: var(--luxia-radius-full);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+    font-weight: var(--luxia-font-weight-bold);
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.luxia-button--primary {
+    color: var(--luxia-surface-background);
+    background: var(--luxia-brand-primary);
+    box-shadow: var(--luxia-shadow-sm);
+}
+
+.luxia-button--primary:hover {
+    background: var(--luxia-brand-primary-dark);
+}
+
+.luxia-button--secondary {
+    color: var(--luxia-brand-primary);
+    background: var(--luxia-surface-background);
+    border-color: var(--luxia-purple-sl-10);
+}
+
+.luxia-button--secondary:hover {
+    background: var(--luxia-surface-subtle);
+}
+
+.luxia-button--danger {
+    color: var(--luxia-surface-background);
+    background: var(--luxia-feedback-warning-error);
+}
+
+.luxia-button:disabled,
+.luxia-button[aria-disabled="true"] {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.luxia-breadcrumbs {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--luxia-space-xs);
+    color: var(--luxia-text-breadcrumbs);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-semibold);
+}
+
+.luxia-breadcrumbs__item--active {
+    color: var(--luxia-brand-primary);
+    pointer-events: none;
+}
+
+.luxia-toggle {
+    position: relative;
+    inline-size: 44px;
+    block-size: 24px;
+    border: 0;
+    border-radius: var(--luxia-radius-full);
+    background: #E2E8F0;
+    cursor: pointer;
+}
+
+.luxia-toggle::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    inline-size: 18px;
+    block-size: 18px;
+    border-radius: var(--luxia-radius-full);
+    background: var(--luxia-surface-background);
+    transition: transform 160ms ease;
+}
+
+.luxia-toggle[aria-checked="true"] {
+    background: var(--luxia-brand-primary);
+}
+
+.luxia-toggle[aria-checked="true"]::after {
+    transform: translateX(20px);
+}
+
+.luxia-choice {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--luxia-space-xs);
+    color: var(--luxia-brand-primary);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+}
+
+.luxia-choice input {
+    accent-color: var(--luxia-brand-primary);
+}
+
+.luxia-tooltip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--luxia-space-xs);
+    position: relative;
+}
+
+.luxia-tooltip__bubble {
+    max-width: 320px;
+    padding: var(--luxia-space-sm) var(--luxia-space-md);
+    border-radius: var(--luxia-radius-md);
+    background: var(--luxia-brand-primary);
+    color: var(--luxia-surface-background);
+    box-shadow: var(--luxia-shadow-md);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+}
+
+.luxia-card {
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-md);
+    background: var(--luxia-surface-background);
+    box-shadow: var(--luxia-shadow-sm);
+    padding: var(--luxia-space-lg);
+}
+
+.luxia-card--dark {
+    color: var(--luxia-surface-background);
+    background: var(--luxia-brand-primary);
+}
+
+.luxia-tile {
+    display: inline-flex;
+    flex-direction: column;
+    gap: var(--luxia-space-xs);
+    min-width: 96px;
+    padding: var(--luxia-space-md);
+    border-radius: var(--luxia-radius-sm);
+    background: var(--luxia-brand-primary);
+    color: var(--luxia-surface-background);
+}
+
+.luxia-field {
+    display: grid;
+    gap: var(--luxia-space-xs);
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-field__label {
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-semibold);
+    color: var(--luxia-brand-primary);
+}
+
+.luxia-input {
+    min-height: 40px;
+    width: 100%;
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-sm);
+    padding: 0 var(--luxia-space-md);
+    color: var(--luxia-text-black);
+    background: var(--luxia-surface-background);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+}
+
+.luxia-input:focus {
+    outline: 2px solid var(--luxia-purple-sl-10);
+    border-color: var(--luxia-brand-secondary-light);
+}
+
+.luxia-input[aria-invalid="true"] {
+    border-color: var(--luxia-feedback-warning-error);
+}
+
+.luxia-field__hint {
+    font-size: var(--luxia-font-size-label-caption);
+}
+
+.luxia-field__error {
+    font-size: var(--luxia-font-size-label-caption);
+    color: var(--luxia-feedback-warning-error);
+}
+
+.luxia-dropdown {
+    display: grid;
+    gap: var(--luxia-space-xs);
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-dropdown__trigger {
+    min-height: 40px;
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-sm);
+    background: var(--luxia-surface-background);
+    color: var(--luxia-brand-primary);
+    padding: 0 var(--luxia-space-md);
+}
+
+.luxia-dropdown__menu {
+    margin-top: var(--luxia-space-xs);
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-md);
+    background: var(--luxia-surface-background);
+    box-shadow: var(--luxia-shadow-md);
+    padding: var(--luxia-space-sm);
+}
+
+.luxia-sidebar {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    background: var(--luxia-brand-primary);
+    color: var(--luxia-surface-background);
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-sidebar__nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--luxia-space-sm);
+    min-height: 40px;
+    padding: 0 var(--luxia-space-md);
+    border-radius: var(--luxia-radius-sm);
+    color: inherit;
+}
+
+.luxia-sidebar__nav-item--active {
+    background: var(--luxia-brand-secondary-light);
+}
+
+.luxia-chat-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--luxia-space-md);
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-full);
+    background: var(--luxia-surface-background);
+    padding: var(--luxia-space-xs) var(--luxia-space-md);
+    box-shadow: var(--luxia-shadow-sm);
+}
+
+.luxia-chat-input {
+    flex: 1;
+    border: 0;
+    outline: 0;
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+}
+
+/* Batch 02 component starter styles */
+.luxia-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--luxia-space-xs);
+    min-height: 24px;
+    max-width: max-content;
+    padding: 0 var(--luxia-space-sm);
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-full);
+    background: var(--luxia-surface-background);
+    color: var(--luxia-brand-primary);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-semibold);
+}
+
+.luxia-badge--selected {
+    background: var(--luxia-brand-primary);
+    border-color: var(--luxia-brand-primary);
+    color: var(--luxia-surface-background);
+}
+
+.luxia-badge--info {
+    background: var(--luxia-surface-subtle);
+    border-color: var(--luxia-purple-sl-10);
+}
+
+.luxia-drag-drop {
+    display: grid;
+    place-items: center;
+    gap: var(--luxia-space-md);
+    min-height: 180px;
+    padding: var(--luxia-space-xl);
+    border: 1.5px dashed var(--luxia-brand-secondary-light);
+    border-radius: var(--luxia-radius-md);
+    background: var(--luxia-surface-subtle);
+    color: var(--luxia-brand-primary);
+    text-align: center;
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-drag-drop--compact {
+    min-height: 120px;
+    padding: var(--luxia-space-lg);
+}
+
+.luxia-drag-drop--uploaded {
+    border-style: solid;
+    background: var(--luxia-surface-background);
+}
+
+.luxia-drag-drop--error {
+    border-color: var(--luxia-feedback-warning-error);
+    color: var(--luxia-feedback-warning-error);
+}
+
+.luxia-stepper {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--luxia-space-md);
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-stepper__step {
+    display: grid;
+    justify-items: center;
+    gap: var(--luxia-space-xs);
+    color: var(--luxia-text-breadcrumbs);
+}
+
+.luxia-stepper__indicator {
+    display: grid;
+    place-items: center;
+    inline-size: 32px;
+    block-size: 32px;
+    border-radius: var(--luxia-radius-full);
+    border: 1.5px solid currentColor;
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-stepper__step--completed,
+.luxia-stepper__step--active {
+    color: var(--luxia-brand-primary);
+}
+
+.luxia-stepper__step--completed .luxia-stepper__indicator {
+    background: var(--luxia-brand-primary);
+    color: var(--luxia-surface-background);
+    border-color: var(--luxia-brand-primary);
+}
+
+.luxia-stepper__step--disabled {
+    color: #CBD5E1;
+    pointer-events: none;
+}
+
+.luxia-overlay {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: var(--luxia-space-3xl);
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+}
+
+.luxia-popup {
+    width: min(720px, 100%);
+    border-radius: var(--luxia-radius-xl);
+    background: var(--luxia-surface-background);
+    box-shadow: var(--luxia-shadow-xl);
+    font-family: var(--luxia-font-family);
+    overflow: hidden;
+}
+
+.luxia-popup__header,
+.luxia-popup__body {
+    padding: var(--luxia-space-lg);
+}
+
+.luxia-popup__footer {
+    padding: var(--luxia-space-lg);
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--luxia-space-sm);
+    border-top: 1px solid var(--luxia-purple-sl-10);
+}
+
+.luxia-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--luxia-text-black);
+    background: var(--luxia-surface-background);
+    font-family: var(--luxia-font-family);
+    font-size: var(--luxia-font-size-body-small);
+}
+
+.luxia-table th,
+.luxia-table td {
+    padding: var(--luxia-space-sm) var(--luxia-space-md);
+    border-bottom: 1px solid var(--luxia-purple-sl-10);
+    text-align: left;
+    vertical-align: middle;
+}
+
+.luxia-table th {
+    color: var(--luxia-brand-primary);
+    font-size: var(--luxia-font-size-label-caption);
+    font-weight: var(--luxia-font-weight-semibold);
+}
+
+.luxia-table tr:hover {
+    background: var(--luxia-surface-subtle);
+}
+
+.luxia-table__cta {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.luxia-truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.luxia-tabs {
+    display: flex;
+    align-items: center;
+    gap: var(--luxia-space-xs);
+    border-bottom: 1px solid var(--luxia-purple-sl-10);
+    font-family: var(--luxia-font-family);
+}
+
+.luxia-tab {
+    min-height: 40px;
+    padding: 0 var(--luxia-space-md);
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--luxia-text-breadcrumbs);
+    font-size: var(--luxia-font-size-body-small);
+    font-weight: var(--luxia-font-weight-semibold);
+    cursor: pointer;
+}
+
+.luxia-tab[aria-selected="true"],
+.luxia-tab--selected {
+    color: var(--luxia-brand-primary);
+    border-bottom-color: var(--luxia-brand-primary);
+}

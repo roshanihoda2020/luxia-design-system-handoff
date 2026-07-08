@@ -1,4 +1,4 @@
-import "../tokens/luxia-official-foundations.css";
+import "../tokens/luxia-design-system.css";
 
 export function LuxiaButton({
   children,
