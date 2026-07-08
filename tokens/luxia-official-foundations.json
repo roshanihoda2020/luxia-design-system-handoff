@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "name": "Luxia / Fancy Factory Official Foundations",
+    "source_documents": [
+      "Colori.pdf",
+      "Tipografia.pdf",
+      "Logo.pdf",
+      "Icone.pdf",
+      "Ombre.pdf",
+      "Grids & Spacing.pdf"
+    ],
+    "status": "Foundation tokens extracted from Fancy Factory design-system PDFs",
+    "note": "Use these as the official foundation layer. Continue verifying component-level values in Figma Dev Mode. Keep both brand.terziary (source wording) and brand.tertiary (English alias) mapped to the same value."
+  },
+  "colors": {
+    "brand": {
+      "primary": "#30214E",
+      "primaryDark": "#281B41",
+      "secondaryLight": "#8F63EB",
+      "terziary": "#96DBFB",
+      "tertiary": "#96DBFB"
+    },
+    "text": {
+      "black": "#000000",
+      "breadcrumbs": "#697077",
+      "dataYellow": "#FFCC00"
+    },
+    "surfaces": {
+      "background": "#FFFFFF",
+      "surfaceSubtle": "#FAFDFF"
+    },
+    "feedback": {
+      "success": "#05AA3E",
+      "warningError": "#F75050"
+    },
+    "purpleScale": {
+      "sl70": "#30214E",
+      "sl60": "#7752C4",
+      "sl50SecondaryLight": "#8F63EB",
+      "sl40": "#A27DEE",
+      "sl30": "#B497F2",
+      "sl20": "#C7B1F5",
+      "sl10": "#DACBF8"
+    },
+    "blueScale": {
+      "t70": "#4B6E7E",
+      "t60": "#6492A7",
+      "t50Terziary": "#96DBFB",
+      "t40": "#A8E1FC",
+      "t30": "#B9E7FC",
+      "t20": "#CBEDFD",
+      "t10": "#EEF9FE"
+    }
+  },
+  "typography": {
+    "fontFamily": "Nunito",
+    "styles": {
+      "displayH1": {
+        "fontSize": "40px",
+        "fontWeight": 800,
+        "fontWeightName": "ExtraBold",
+        "usage": "Main page titles, rarely used for hero or landing screens."
+      },
+      "headingH2": {
+        "fontSize": "32px",
+        "fontWeight": 700,
+        "fontWeightName": "Bold",
+        "usage": "Main section titles."
+      },
+      "headingH3": {
+        "fontSize": "24px",
+        "fontWeight": 700,
+        "fontWeightName": "Bold",
+        "usage": "Subtitles, card titles, modal titles."
+      },
+      "headingH4": {
+        "fontSize": "20px",
+        "fontWeight": 600,
+        "fontWeightName": "SemiBold",
+        "usage": "Component titles, side panels, table headers."
+      },
+      "bodyLarge": {
+        "fontSize": "18px",
+        "fontWeight": 400,
+        "fontWeightName": "Regular",
+        "usage": "Main paragraphs and extended descriptions."
+      },
+      "bodyMedium": {
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "fontWeightName": "Regular",
+        "usage": "Standard UI text: forms, labels, tooltips, most components."
+      },
+      "bodySmall": {
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "fontWeightName": "Regular",
+        "usage": "Secondary text, notes, captions."
+      },
+      "labelPlaceholder": {
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "fontStyle": "italic",
+        "fontWeightName": "Regular Italic",
+        "usage": "Placeholder text inside inputs."
+      },
+      "labelCaption": {
+        "fontSize": "12px",
+        "fontWeight": 600,
+        "fontWeightName": "SemiBold",
+        "usage": "Labels, badges, tab labels, column headers."
+      }
+    },
+    "weights": {
+      "regular": 400,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    }
+  },
+  "spacing": {
+    "scale": {
+      "spaceXs": "8px",
+      "spaceSm": "12px",
+      "spaceMd": "16px",
+      "spaceLg": "24px",
+      "spaceXl": "32px",
+      "space2xl": "40px",
+      "space3xl": "48px"
+    },
+    "principle": "Luxia spacing is based on an 8pt scale. Padding, gap, and margin should follow multiples of 8 whenever possible."
+  },
+  "radius": {
+    "none": "0px",
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "full": "50%"
+  },
+  "grid": {
+    "desktop": {
+      "screenWidth": "1920px",
+      "contentWidth": "1640px",
+      "columns": 12,
+      "gutter": "24px",
+      "sideMargin": "48px",
+      "topPadding": "48px"
+    }
+  },
+  "shadows": {
+    "xs": "0 1px 2px rgba(48, 33, 78, 0.05)",
+    "sm": "0 2px 8px rgba(48, 33, 78, 0.08)",
+    "md": "0 4px 16px rgba(48, 33, 78, 0.10)",
+    "lg": "0 8px 24px rgba(48, 33, 78, 0.12)",
+    "xl": "0 16px 48px rgba(48, 33, 78, 0.16)"
+  },
+  "logo": {
+    "variants": [
+      "Logo standard: icon + LUXIA text",
+      "Solo icona: compact contexts such as favicon, collapsed sidebar, app icon",
+      "White logo on primary/colored background"
+    ],
+    "clearSpace": "Keep free space around the logo equal to the height of the X in the logotype.",
+    "doNot": [
+      "Do not deform proportions.",
+      "Do not change official colors.",
+      "Do not add effects such as shadows, gradients, or outlines.",
+      "Do not rotate the logo."
+    ],
+    "note": "The logo PDF mentions a primary background value #5E77EB, while the color PDF defines primary as #30214E. Verify this conflict in Figma before implementation."
+  },
+  "icons": {
+    "library": "Vuesax – UIX Icons Set",
+    "style": "Linear",
+    "rule": "Keep original Vuesax icon names for consistency and searchability.",
+    "categories": [
+      "Money Linear",
+      "Type, Paragraph, Character Linear",
+      "Arrow Linear",
+      "Weather Linear",
+      "Users Linear",
+      "Files Linear",
+      "Emails, Messages Linear",
+      "Design, Tools Linear",
+      "Location Linear",
+      "Shop Linear",
+      "Delivery Linear",
+      "Search Linear",
+      "Astrology Linear",
+      "Building Linear",
+      "Business Linear",
+      "Call Linear",
+      "Computers, Devices, Electronics Linear",
+      "Support, Like, Question Linear",
+      "Time Linear",
+      "Essential Linear",
+      "Archive Linear",
+      "Settings Linear",
+      "Programming Linear",
+      "Notifications Linear",
+      "Content, Edit Linear",
+      "Security Linear",
+      "Crypto Currency Linear",
+      "Grid Linear",
+      "School, Learning Linear",
+      "Video, Audio, Image Linear",
+      "Crypto - Company",
+      "Car Linear"
+    ]
+  }
+}

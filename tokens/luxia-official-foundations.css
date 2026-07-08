@@ -1,0 +1,230 @@
+/* Luxia / Fancy Factory — Official Foundation Tokens
+   Extracted from the Fancy Factory design-system PDFs:
+   Colori, Tipografia, Logo, Icone, Ombre, Grids & Spacing.
+   Keep Figma as source of truth for final component-specific values.
+*/
+
+:root {
+  /* Brand colors */
+  --luxia-brand-primary: #30214E;
+  --luxia-brand-primary-dark: #281B41;
+  --luxia-brand-secondary-light: #8F63EB;
+  --luxia-brand-terziary: #96DBFB;
+  --luxia-brand-tertiary: #96DBFB;
+
+  /* Text / utility colors */
+  --luxia-text-black: #000000;
+  --luxia-text-breadcrumbs: #697077;
+  --luxia-data-yellow: #FFCC00;
+
+  /* Surfaces */
+  --luxia-surface-background: #FFFFFF;
+  --luxia-surface-subtle: #FAFDFF;
+
+  /* Feedback */
+  --luxia-feedback-success: #05AA3E;
+  --luxia-feedback-warning-error: #F75050;
+
+  /* Purple scale */
+  --luxia-purple-sl-70: #30214E;
+  --luxia-purple-sl-60: #7752C4;
+  --luxia-purple-sl-50: #8F63EB;
+  --luxia-purple-sl-40: #A27DEE;
+  --luxia-purple-sl-30: #B497F2;
+  --luxia-purple-sl-20: #C7B1F5;
+  --luxia-purple-sl-10: #DACBF8;
+
+  /* Blue scale */
+  --luxia-blue-t-70: #4B6E7E;
+  --luxia-blue-t-60: #6492A7;
+  --luxia-blue-t-50: #96DBFB;
+  --luxia-blue-t-40: #A8E1FC;
+  --luxia-blue-t-30: #B9E7FC;
+  --luxia-blue-t-20: #CBEDFD;
+  --luxia-blue-t-10: #EEF9FE;
+
+  /* Typography */
+  --luxia-font-family: Nunito, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --luxia-font-size-display-h1: 40px;
+  --luxia-font-size-heading-h2: 32px;
+  --luxia-font-size-heading-h3: 24px;
+  --luxia-font-size-heading-h4: 20px;
+  --luxia-font-size-body-large: 18px;
+  --luxia-font-size-body-medium: 16px;
+  --luxia-font-size-body-small: 14px;
+  --luxia-font-size-label-caption: 12px;
+
+  --luxia-font-weight-regular: 400;
+  --luxia-font-weight-semibold: 600;
+  --luxia-font-weight-bold: 700;
+  --luxia-font-weight-extrabold: 800;
+
+  /* Spacing */
+  --luxia-space-xs: 8px;
+  --luxia-space-sm: 12px;
+  --luxia-space-md: 16px;
+  --luxia-space-lg: 24px;
+  --luxia-space-xl: 32px;
+  --luxia-space-2xl: 40px;
+  --luxia-space-3xl: 48px;
+
+  /* Radius */
+  --luxia-radius-none: 0;
+  --luxia-radius-xs: 4px;
+  --luxia-radius-sm: 8px;
+  --luxia-radius-md: 12px;
+  --luxia-radius-lg: 16px;
+  --luxia-radius-xl: 24px;
+  --luxia-radius-full: 50%;
+
+  /* Grid */
+  --luxia-grid-desktop-screen: 1920px;
+  --luxia-grid-desktop-content: 1640px;
+  --luxia-grid-desktop-columns: 12;
+  --luxia-grid-desktop-gutter: 24px;
+  --luxia-grid-desktop-side-margin: 48px;
+  --luxia-grid-desktop-top-padding: 48px;
+
+  /* Shadows */
+  --luxia-shadow-xs: 0 1px 2px rgba(48, 33, 78, 0.05);
+  --luxia-shadow-sm: 0 2px 8px rgba(48, 33, 78, 0.08);
+  --luxia-shadow-md: 0 4px 16px rgba(48, 33, 78, 0.10);
+  --luxia-shadow-lg: 0 8px 24px rgba(48, 33, 78, 0.12);
+  --luxia-shadow-xl: 0 16px 48px rgba(48, 33, 78, 0.16);
+}
+
+/* Typography utility classes */
+.luxia-display-h1 {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-display-h1);
+  font-weight: var(--luxia-font-weight-extrabold);
+}
+
+.luxia-heading-h2 {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-heading-h2);
+  font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-heading-h3 {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-heading-h3);
+  font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-heading-h4 {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-heading-h4);
+  font-weight: var(--luxia-font-weight-semibold);
+}
+
+.luxia-body-large {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-body-large);
+  font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-body-medium {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-body-medium);
+  font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-body-small {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-body-small);
+  font-weight: var(--luxia-font-weight-regular);
+}
+
+.luxia-label-caption {
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-label-caption);
+  font-weight: var(--luxia-font-weight-semibold);
+}
+
+/* Starter component classes aligned to official foundation tokens */
+.luxia-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--luxia-space-xs);
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: var(--luxia-radius-full);
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-body-small);
+  font-weight: var(--luxia-font-weight-bold);
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.luxia-button--primary {
+  color: var(--luxia-surface-background);
+  background: var(--luxia-brand-primary);
+  box-shadow: var(--luxia-shadow-sm);
+}
+
+.luxia-button--primary:hover {
+  background: var(--luxia-brand-primary-dark);
+}
+
+.luxia-button--secondary {
+  color: var(--luxia-brand-primary);
+  background: var(--luxia-surface-background);
+  border-color: var(--luxia-purple-sl-10);
+}
+
+.luxia-button--secondary:hover {
+  background: var(--luxia-surface-subtle);
+}
+
+.luxia-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  padding: 2px 10px;
+  border: 1px solid var(--luxia-purple-sl-10);
+  border-radius: var(--luxia-radius-full);
+  color: var(--luxia-brand-primary);
+  background: var(--luxia-surface-background);
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-label-caption);
+  font-weight: var(--luxia-font-weight-bold);
+}
+
+.luxia-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--luxia-purple-sl-10);
+  border-radius: var(--luxia-radius-md);
+  color: var(--luxia-brand-primary);
+  background: var(--luxia-surface-background);
+  font-family: var(--luxia-font-family);
+  font-size: var(--luxia-font-size-body-small);
+}
+
+.luxia-input:focus {
+  outline: 2px solid var(--luxia-purple-sl-10);
+  border-color: var(--luxia-brand-secondary-light);
+}
+
+.luxia-card {
+  padding: 20px;
+  border: 1px solid var(--luxia-purple-sl-10);
+  border-radius: var(--luxia-radius-xl);
+  color: var(--luxia-brand-primary);
+  background: var(--luxia-surface-background);
+  box-shadow: var(--luxia-shadow-sm);
+}
+
+.luxia-sidebar {
+  color: var(--luxia-surface-background);
+  background: linear-gradient(180deg, var(--luxia-brand-primary) 0%, var(--luxia-brand-primary-dark) 100%);
+  font-family: var(--luxia-font-family);
+  box-shadow: var(--luxia-shadow-lg);
+}

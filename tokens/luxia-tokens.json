@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "name": "Luxia / Fancy Factory Design System",
+    "status": "Legacy draft backup (not primary source of truth)",
+    "source": "Uploaded Figma .fig file: Luxia-Design System.fig",
+    "note": "Kept for historical comparison only. Use tokens/luxia-official-foundations.css and tokens/luxia-official-foundations.json as official foundation source; verify component-level values in Figma Dev Mode."
+  },
+  "color": {
+    "primary": {
+      "900": "#30214E",
+      "800": "#281B41",
+      "600": "#5E3DBA",
+      "500": "#8F63EB",
+      "100": "#DACBF8",
+      "50": "#F7F2FF"
+    },
+    "accent": {
+      "blue": "#96DBFB",
+      "blueSoft": "#EEF9FE"
+    },
+    "background": {
+      "app": "#FAFDFF",
+      "surface": "#FFFFFF",
+      "surfaceSoft": "#F7F7FF",
+      "darkSurface": "#11091F"
+    },
+    "border": {
+      "default": "#DACBF8",
+      "subtle": "#E9E4F7",
+      "dark": "#3A2A59"
+    },
+    "text": {
+      "primary": "#1E1730",
+      "secondary": "#625873",
+      "muted": "#8E879A",
+      "inverse": "#FFFFFF"
+    },
+    "state": {
+      "success": "#05AA3E",
+      "warning": "#F7B500",
+      "error": "#F75050",
+      "info": "#5E77EB"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "base": "Nunito, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    },
+    "size": {
+      "xs": "12px",
+      "sm": "14px",
+      "md": "16px",
+      "lg": "20px",
+      "xl": "24px",
+      "2xl": "32px"
+    },
+    "weight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    },
+    "lineHeight": {
+      "tight": "1.2",
+      "normal": "1.45",
+      "relaxed": "1.6"
+    }
+  },
+  "space": {
+    "0": "0px",
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "10": "40px",
+    "12": "48px"
+  },
+  "radius": {
+    "sm": "6px",
+    "md": "10px",
+    "lg": "12px",
+    "xl": "16px",
+    "pill": "999px"
+  },
+  "shadow": {
+    "soft": "0 8px 24px rgba(48, 33, 78, 0.08)",
+    "card": "0 12px 30px rgba(48, 33, 78, 0.12)",
+    "overlay": "0 20px 60px rgba(17, 9, 31, 0.22)"
+  },
+  "componentGroups": [
+    "Logo",
+    "Icons",
+    "Shadows",
+    "Grid & Spacing",
+    "Buttons",
+    "Toggles",
+    "Tooltips",
+    "Checkboxes & Radio",
+    "Dropdown",
+    "Menu & Sidebar",
+    "Cards & Tiles",
+    "Inputs & Forms",
+    "Chat",
+    "Tabs",
+    "Drag & Drop",
+    "Tables",
+    "Popups & Overlay",
+    "Badges",
+    "Progress Indicators"
+  ]
+}
