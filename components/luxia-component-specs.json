@@ -32,6 +32,15 @@
             "tokens/luxia-design-system.css",
             "tokens/luxia-official-foundations.json"
         ],
+        "gradients": {
+            "source": "Colori.svg",
+            "note": "These gradients were extracted from official Colori.svg.",
+            "tokens": {
+                "luxia-gradient-black-primary": "linear-gradient(90deg, #000000 0%, #30214E 100%)",
+                "luxia-gradient-primary-secondary": "linear-gradient(84.18deg, #30214E 38.5047%, #8F63EB 96.6756%)",
+                "luxia-gradient-secondary-tertiary": "linear-gradient(90deg, #8F63EB 0%, #96DBFB 100%)"
+            }
+        },
         "components": "components/luxia-component-specs.json",
         "documentation": "docs/luxia-design-system-handoff.md",
         "figma": "Figma source file and Dev Mode for exact component measurements and prototype behavior"

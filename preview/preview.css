@@ -165,6 +165,21 @@ body {
     background: var(--luxia-surface-background);
 }
 
+.gradient-swatch-grid {
+    display: grid;
+    gap: var(--luxia-space-sm);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    margin-bottom: var(--luxia-space-md);
+}
+
+.gradient-swatch {
+    min-height: 120px;
+}
+
+.gradient-chip {
+    min-height: 88px;
+}
+
 .spacing-scale {
     display: flex;
     flex-wrap: wrap;

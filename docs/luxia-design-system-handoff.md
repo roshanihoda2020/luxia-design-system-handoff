@@ -60,6 +60,14 @@ The canonical foundations in tokens/luxia-design-system.css include:
 - Logo and icon rules:
   - Keep original documented restrictions and naming conventions
 
+### Gradients
+
+The following gradient tokens were extracted from the official Colori.svg:
+
+- --luxia-gradient-black-primary: linear-gradient(90deg, #000000 0%, #30214E 100%)
+- --luxia-gradient-primary-secondary: linear-gradient(84.18deg, #30214E 38.5047%, #8F63EB 96.6756%)
+- --luxia-gradient-secondary-tertiary: linear-gradient(90deg, #8F63EB 0%, #96DBFB 100%)
+
 ## Component families
 
 The merged component spec file covers:
