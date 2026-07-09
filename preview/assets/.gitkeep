@@ -1,0 +1,5 @@
+# Keep preview/assets committed before SVG assets are added.
+# Required filenames:
+# - logo-originale.svg
+# - logo-negativo.svg
+# - icone.svg
