@@ -12,12 +12,9 @@
 <body>
     <main class="preview-shell">
         <h1 class="preview-title luxia-heading-h2">Luxia Design System Preview</h1>
-        <p class="preview-note">Preview page for testing only. Figma remains the visual and interaction source of truth.
+        <p class="preview-note">This preview is a structured handoff board for Luxia design-system foundations,
+            components, and interaction states. Figma remains the visual reference for final implementation details.
         </p>
-        <div class="preview-warning">
-            This preview shows the documented Luxia component coverage. Exact visual matching must be verified in Figma
-            Dev Mode. Any missing gradients, dimensions, or component-specific values must not be invented.
-        </div>
 
         <section class="preview-section" id="foundations">
             <h2 class="luxia-heading-h3">1. Foundations</h2>
@@ -404,21 +401,26 @@
             <div class="component-matrix button-matrix">
                 <div class="matrix-card">
                     <div class="matrix-label">Button primary</div><button class="luxia-button luxia-button--primary"
-                        type="button">Primary</button>
+                        type="button">Button primary</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button secondary</div><button class="luxia-button luxia-button--secondary"
-                        type="button">Secondary</button>
+                        type="button">Button secondary</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button Tertiary</div><button class="luxia-button luxia-button--tertiary"
-                        type="button">Tertiary</button>
+                        type="button">Button Tertiary</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Only icon</div>
-                    <div class="icon-tooltip-demo is-open">
+                    <div class="icon-tooltip-demo">
                         <button class="luxia-button luxia-button--icon" type="button" aria-label="Only icon action">
-                            <span class="button-icon" aria-hidden="true">E</span>
+                            <span class="button-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M4 20h4l10-10-4-4L4 16v4z"></path>
+                                    <path d="M13 7l4 4"></path>
+                                </svg>
+                            </span>
                         </button>
                         <div class="luxia-tooltip__bubble">Only icon quick action</div>
                     </div>
@@ -426,37 +428,46 @@
                 <div class="matrix-card">
                     <div class="matrix-label">Chat / microphone icon</div><button
                         class="luxia-button luxia-button--chat" type="button" aria-label="Chat or microphone"><span
-                            class="button-icon" aria-hidden="true">M</span></button>
+                            class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="M12 15a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"></path>
+                                <path d="M6 11a6 6 0 0 0 12 0"></path>
+                                <path d="M12 17v4"></path>
+                                <path d="M9 21h6"></path>
+                            </svg></span></button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button active</div><button class="luxia-button luxia-button--success"
-                        type="button">Active</button>
+                        type="button">Button active</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Secondary icon</div><button
                         class="luxia-button luxia-button--secondary-icon" type="button"><span class="button-icon"
-                            aria-hidden="true">&gt;</span>Secondary</button>
+                            aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="m9 6 6 6-6 6"></path>
+                            </svg></span>Secondary icon</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button back</div><button class="luxia-button luxia-button--back"
-                        type="button"><span class="button-icon" aria-hidden="true">&lt;</span>Back</button>
+                        type="button"><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                <path d="m15 6-6 6 6 6"></path>
+                            </svg></span>Button back</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button alert</div><button class="luxia-button luxia-button--danger"
-                        type="button">Alert</button>
+                        type="button">Button alert</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button tertiary alert</div><button
-                        class="luxia-button luxia-button--tertiary-danger" type="button">Tertiary Alert</button>
+                        class="luxia-button luxia-button--tertiary-danger" type="button">Button tertiary alert</button>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">Button tertiary alert underlined</div><button
                         class="luxia-button luxia-button--tertiary-danger luxia-button--tertiary-danger-underline"
-                        type="button">Tertiary Alert</button>
+                        type="button">Button tertiary alert</button>
                 </div>
             </div>
-            <p class="section-note" style="margin-top: var(--luxia-space-md);">Only icon buttons must always include
-                tooltip support.</p>
+            <p class="section-note" style="margin-top: var(--luxia-space-md);">Only icon buttons require a tooltip and
+                accessible label.</p>
             <div class="preview-card" style="margin-top: var(--luxia-space-md);">
                 <h3 class="luxia-heading-h4">Complete button matrix</h3>
                 <div class="table-wrap">
@@ -506,53 +517,65 @@
                             </tr>
                             <tr>
                                 <td>Only icon</td>
-                                <td>
-                                    <div class="icon-tooltip-demo is-open">
-                                        <button class="luxia-button luxia-button--icon" type="button"
-                                            aria-label="Only icon default"><span class="button-icon"
-                                                aria-hidden="true">E</span></button>
-                                        <div class="luxia-tooltip__bubble">Only icon quick action</div>
-                                    </div>
-                                </td>
-                                <td>
-                                    <div class="icon-tooltip-demo is-open">
-                                        <button class="luxia-button luxia-button--icon is-hover-preview" type="button"
-                                            aria-label="Only icon hover"><span class="button-icon"
-                                                aria-hidden="true">E</span></button>
-                                        <div class="luxia-tooltip__bubble">Only icon quick action</div>
-                                    </div>
-                                </td>
-                                <td>
-                                    <div class="icon-tooltip-demo is-open">
-                                        <button class="luxia-button luxia-button--icon is-active-preview" type="button"
-                                            aria-label="Only icon active"><span class="button-icon"
-                                                aria-hidden="true">E</span></button>
-                                        <div class="luxia-tooltip__bubble">Only icon quick action</div>
-                                    </div>
-                                </td>
-                                <td>
-                                    <div class="icon-tooltip-demo is-open">
-                                        <button class="luxia-button luxia-button--icon" type="button"
-                                            aria-label="Only icon disabled" disabled><span class="button-icon"
-                                                aria-hidden="true">E</span></button>
-                                        <div class="luxia-tooltip__bubble">Only icon quick action</div>
-                                    </div>
-                                </td>
+                                <td><button class="luxia-button luxia-button--icon" type="button"
+                                        aria-label="Only icon default"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M4 20h4l10-10-4-4L4 16v4z"></path>
+                                                <path d="M13 7l4 4"></path>
+                                            </svg></span></button></td>
+                                <td><button class="luxia-button luxia-button--icon is-hover-preview" type="button"
+                                        aria-label="Only icon hover"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M4 20h4l10-10-4-4L4 16v4z"></path>
+                                                <path d="M13 7l4 4"></path>
+                                            </svg></span></button></td>
+                                <td><button class="luxia-button luxia-button--icon is-active-preview" type="button"
+                                        aria-label="Only icon active"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M4 20h4l10-10-4-4L4 16v4z"></path>
+                                                <path d="M13 7l4 4"></path>
+                                            </svg></span></button></td>
+                                <td><button class="luxia-button luxia-button--icon" type="button"
+                                        aria-label="Only icon disabled" disabled><span class="button-icon"
+                                            aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="M4 20h4l10-10-4-4L4 16v4z"></path>
+                                                <path d="M13 7l4 4"></path>
+                                            </svg></span></button></td>
                             </tr>
                             <tr>
                                 <td>Chat / microphone icon</td>
                                 <td><button class="luxia-button luxia-button--chat" type="button"
-                                        aria-label="Chat default"><span class="button-icon"
-                                            aria-hidden="true">M</span></button></td>
+                                        aria-label="Chat default"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M12 15a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"></path>
+                                                <path d="M6 11a6 6 0 0 0 12 0"></path>
+                                                <path d="M12 17v4"></path>
+                                                <path d="M9 21h6"></path>
+                                            </svg></span></button></td>
                                 <td><button class="luxia-button luxia-button--chat is-hover-preview" type="button"
-                                        aria-label="Chat hover"><span class="button-icon"
-                                            aria-hidden="true">M</span></button></td>
+                                        aria-label="Chat hover"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M12 15a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"></path>
+                                                <path d="M6 11a6 6 0 0 0 12 0"></path>
+                                                <path d="M12 17v4"></path>
+                                                <path d="M9 21h6"></path>
+                                            </svg></span></button></td>
                                 <td><button class="luxia-button luxia-button--chat is-active-preview" type="button"
-                                        aria-label="Chat active"><span class="button-icon"
-                                            aria-hidden="true">M</span></button></td>
+                                        aria-label="Chat active"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="M12 15a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"></path>
+                                                <path d="M6 11a6 6 0 0 0 12 0"></path>
+                                                <path d="M12 17v4"></path>
+                                                <path d="M9 21h6"></path>
+                                            </svg></span></button></td>
                                 <td><button class="luxia-button luxia-button--chat" type="button"
                                         aria-label="Chat disabled" disabled><span class="button-icon"
-                                            aria-hidden="true">M</span></button></td>
+                                            aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="M12 15a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"></path>
+                                                <path d="M6 11a6 6 0 0 0 12 0"></path>
+                                                <path d="M12 17v4"></path>
+                                                <path d="M9 21h6"></path>
+                                            </svg></span></button></td>
                             </tr>
                             <tr>
                                 <td>Button active</td>
@@ -568,28 +591,43 @@
                             <tr>
                                 <td>Secondary icon</td>
                                 <td><button class="luxia-button luxia-button--secondary-icon" type="button"><span
-                                            class="button-icon" aria-hidden="true">&gt;</span>Secondary</button></td>
+                                            class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="m9 6 6 6-6 6"></path>
+                                            </svg></span>Secondary</button></td>
                                 <td><button class="luxia-button luxia-button--secondary-icon is-hover-preview"
-                                        type="button"><span class="button-icon"
-                                            aria-hidden="true">&gt;</span>Secondary</button></td>
+                                        type="button"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="m9 6 6 6-6 6"></path>
+                                            </svg></span>Secondary</button></td>
                                 <td><button class="luxia-button luxia-button--secondary-icon is-active-preview"
-                                        type="button"><span class="button-icon"
-                                            aria-hidden="true">&gt;</span>Secondary</button></td>
+                                        type="button"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="m9 6 6 6-6 6"></path>
+                                            </svg></span>Secondary</button></td>
                                 <td><button class="luxia-button luxia-button--secondary-icon" type="button"
-                                        disabled><span class="button-icon"
-                                            aria-hidden="true">&gt;</span>Secondary</button></td>
+                                        disabled><span class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="m9 6 6 6-6 6"></path>
+                                            </svg></span>Secondary</button></td>
                             </tr>
                             <tr>
                                 <td>Button back</td>
                                 <td><button class="luxia-button luxia-button--back" type="button"><span
-                                            class="button-icon" aria-hidden="true">&lt;</span>Back</button></td>
+                                            class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="m15 6-6 6 6 6"></path>
+                                            </svg></span>Back</button></td>
                                 <td><button class="luxia-button luxia-button--back is-hover-preview" type="button"><span
-                                            class="button-icon" aria-hidden="true">&lt;</span>Back</button></td>
+                                            class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="m15 6-6 6 6 6"></path>
+                                            </svg></span>Back</button></td>
                                 <td><button class="luxia-button luxia-button--back is-active-preview"
-                                        type="button"><span class="button-icon"
-                                            aria-hidden="true">&lt;</span>Back</button></td>
+                                        type="button"><span class="button-icon" aria-hidden="true"><svg
+                                                viewBox="0 0 24 24">
+                                                <path d="m15 6-6 6 6 6"></path>
+                                            </svg></span>Back</button></td>
                                 <td><button class="luxia-button luxia-button--back" type="button" disabled><span
-                                            class="button-icon" aria-hidden="true">&lt;</span>Back</button></td>
+                                            class="button-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                                                <path d="m15 6-6 6 6 6"></path>
+                                            </svg></span>Back</button></td>
                             </tr>
                             <tr>
                                 <td>Button alert</td>
@@ -770,9 +808,6 @@
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
                     </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
-                    </div>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">tooltip2aDocument</div>
@@ -780,9 +815,6 @@
                     <div class="preview-row">
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
-                    </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
                     </div>
                 </div>
                 <div class="matrix-card">
@@ -792,9 +824,6 @@
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
                     </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
-                    </div>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">tooltipVA</div>
@@ -802,9 +831,6 @@
                     <div class="preview-row">
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
-                    </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
                     </div>
                 </div>
                 <div class="matrix-card">
@@ -814,9 +840,6 @@
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
                     </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
-                    </div>
                 </div>
                 <div class="matrix-card">
                     <div class="matrix-label">tooltip1Variant5Chat</div>
@@ -824,9 +847,6 @@
                     <div class="preview-row">
                         <div class="icon-placeholder">i</div>
                         <span class="matrix-state">closed/icon-only state</span>
-                    </div>
-                    <div class="luxia-tooltip">
-                        <div class="luxia-tooltip__bubble">Open bubble state preview</div>
                     </div>
                 </div>
             </div>
@@ -878,53 +898,54 @@
 
         <section class="preview-section" id="sidebar">
             <h2 class="luxia-heading-h3">7. Sidebar / navigation</h2>
-            <div class="sidebar-preview luxia-sidebar" style="padding: var(--luxia-space-md); max-width: 320px;">
-                <div class="sidebar-logo">Logo placeholder</div>
-                <div class="sidebar-badge">Badge sidebar</div>
-                <div class="luxia-sidebar__nav-item">Home page</div>
-                <div class="luxia-sidebar__nav-item">User &amp; permission</div>
-                <div class="luxia-sidebar__nav-item">Data source</div>
-                <div class="luxia-sidebar__nav-item">Notifications</div>
-                <div class="luxia-sidebar__nav-item luxia-sidebar__nav-item--active">Tools gallery</div>
-                <div class="luxia-sidebar__nav-item">Settings</div>
-                <div class="luxia-sidebar__nav-item">Support</div>
-                <div class="sidebar-footer">Avatar/user area</div>
-            </div>
-            <div class="preview-grid preview-grid-2" style="margin-top: var(--luxia-space-md);">
-                <div class="matrix-card">Nav item default</div>
-                <div class="matrix-card hover-sim">Nav item hover preview</div>
-                <div class="matrix-card active-sim">Nav item active</div>
-                <div class="matrix-card disabled-sim">Nav item disabled</div>
-                <div class="matrix-card">Avatar</div>
-                <div class="matrix-card">Complete sidebar</div>
+            <div class="sidebar-section-grid">
+                <div class="sidebar-preview luxia-sidebar" style="padding: var(--luxia-space-md); max-width: 320px;">
+                    <div class="sidebar-logo">Logo placeholder</div>
+                    <div class="sidebar-badge">Badge sidebar</div>
+                    <div class="luxia-sidebar__nav-item">Home page</div>
+                    <div class="luxia-sidebar__nav-item">User &amp; permission</div>
+                    <div class="luxia-sidebar__nav-item">Data source</div>
+                    <div class="luxia-sidebar__nav-item">Notifications</div>
+                    <div class="luxia-sidebar__nav-item luxia-sidebar__nav-item--active">Tools gallery</div>
+                    <div class="luxia-sidebar__nav-item">Settings</div>
+                    <div class="luxia-sidebar__nav-item">Support</div>
+                    <div class="sidebar-footer">Avatar/user area</div>
+                </div>
+                <div class="sidebar-state-panel">
+                    <h3 class="luxia-heading-h4">Navigation states</h3>
+                    <div class="sidebar-state-grid">
+                        <div class="matrix-card">Nav item default</div>
+                        <div class="matrix-card hover-sim">Nav item hover</div>
+                        <div class="matrix-card active-sim">Nav item active</div>
+                        <div class="matrix-card disabled-sim">Nav item disabled</div>
+                        <div class="matrix-card">Avatar</div>
+                        <div class="matrix-card">Complete sidebar</div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="preview-section" id="chat">
             <h2 class="luxia-heading-h3">8. Chat components</h2>
-            <div class="chat-grid">
+            <div class="chat-section-grid">
                 <div class="luxia-card"><strong>Constellation bar</strong>
                     <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
                             class="luxia-badge">Constellation: Orion</span><span class="luxia-badge">Context:
                             Database</span></div>
                 </div>
                 <div class="luxia-card"><strong>VA info panel</strong>
-                    <p class="luxia-body-small">Assistant: Luxia VA / Status: Active</p>
+                    <p class="luxia-body-small">VA status: Active</p>
                 </div>
                 <div class="luxia-chat-bar"><input class="luxia-chat-input" type="text"
                         value="Chat input bar sample" /><button class="luxia-button luxia-button--primary"
                         type="button">Send</button></div>
-                <div class="luxia-card"><strong>Dropdown chat</strong>
+                <div class="luxia-card"><strong>Response type chips</strong>
                     <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
                             class="luxia-badge">Narrative</span><span class="luxia-badge">Chart</span><span
                             class="luxia-badge">Standard</span><span class="luxia-badge">Deep</span></div>
-                </div>
-                <div class="preview-card"><strong>PDF/CSV response types</strong>
                     <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
                             class="luxia-badge">Narrative</span><span class="luxia-badge">Chart</span><span
                             class="luxia-badge">Open</span></div>
-                </div>
-                <div class="preview-card"><strong>Database response types</strong>
                     <div class="preview-row" style="margin-top: var(--luxia-space-xs);"><span
                             class="luxia-badge">Standard</span><span class="luxia-badge">Deep</span><span
                             class="luxia-badge">Open</span></div>
@@ -1013,7 +1034,7 @@
                 <div>
                     <p class="luxia-field__label">Galaxy tabs</p>
                     <div class="luxia-tabs"><button class="luxia-tab luxia-tab--selected" type="button">Virtual
-                            assistant</button><button class="luxia-tab" type="button">Costellazioni</button><button
+                            analyst</button><button class="luxia-tab" type="button">Costellazioni</button><button
                             class="luxia-tab" type="button">Chat</button></div>
                 </div>
                 <div>
@@ -1078,8 +1099,6 @@
                     <div class="luxia-stepper__indicator">5</div><span class="luxia-label-caption">Not reached</span>
                 </div>
             </div>
-            <div class="stepper-connector-note">Connector line preview only - exact spacing must be verified in Figma.
-            </div>
         </section>
 
         <section class="preview-section" id="popup-overlay">
@@ -1093,8 +1112,8 @@
                         <p class="luxia-body-medium">Static popup card sample.</p>
                     </div>
                     <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
-                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
-                            type="button">Primary button</button></footer>
+                            type="button">Secondary</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary</button></footer>
                 </article>
                 <article class="luxia-popup popup-static">
                     <header class="luxia-popup__header">
@@ -1104,8 +1123,8 @@
                         <p class="luxia-body-medium">Header, body, footer anatomy.</p>
                     </div>
                     <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
-                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
-                            type="button">Primary button</button></footer>
+                            type="button">Secondary</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary</button></footer>
                 </article>
                 <article class="luxia-popup popup-static">
                     <header class="luxia-popup__header">
@@ -1115,45 +1134,18 @@
                         <p class="luxia-body-medium">Creation flow preview.</p>
                     </div>
                     <footer class="luxia-popup__footer"><button class="luxia-button luxia-button--secondary"
-                            type="button">Secondary button</button><button class="luxia-button luxia-button--primary"
-                            type="button">Primary button</button></footer>
+                            type="button">Secondary</button><button class="luxia-button luxia-button--primary"
+                            type="button">Primary</button></footer>
                 </article>
                 <article class="overlay-mockup">
                     <div class="overlay-backdrop">Backdrop</div>
                     <div class="overlay-card"><strong>Full-screen overlay mockup</strong>
-                        <p class="luxia-body-small">Overlay dimensions and behavior must be verified in Figma.</p>
+                        <p class="luxia-body-small">Overlay layout preview.</p>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="preview-section" id="qa-checklist">
-            <h2 class="luxia-heading-h3">14. QA checklist section</h2>
-            <ul class="checklist luxia-body-small">
-                <li><label><input type="checkbox" checked disabled /> CSS file loaded correctly</label></li>
-                <li><label><input type="checkbox" checked disabled /> Colors match official tokens</label></li>
-                <li><label><input type="checkbox" checked disabled /> Typography uses Nunito</label></li>
-                <li><label><input type="checkbox" checked disabled /> Components use canonical Luxia classes</label>
-                </li>
-                <li><label><input type="checkbox" checked disabled /> No legacy CSS imported</label></li>
-                <li><label><input type="checkbox" checked disabled /> Figma still required for final exact QA</label>
-                </li>
-            </ul>
-        </section>
-
-        <section class="preview-section" id="exactness-qa">
-            <h2 class="luxia-heading-h3">15. Exactness QA against Fancy Factory</h2>
-            <ul class="checklist luxia-body-small">
-                <li>Compare buttons against Figma</li>
-                <li>Compare sidebar against Figma</li>
-                <li>Compare cards/tiles against Figma</li>
-                <li>Compare dropdown open states against Figma</li>
-                <li>Compare popup/overlay dimensions against Figma</li>
-                <li>Check whether gradients exist in Figma and add official gradient tokens only if confirmed</li>
-                <li>Check #5E77EB conflict against official #30214E</li>
-                <li>Confirm all states: default, hover, active, disabled, selected, error, loading</li>
-            </ul>
-        </section>
     </main>
 </body>
 

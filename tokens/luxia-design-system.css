@@ -140,11 +140,12 @@
     /* Button foundation - extracted from Grids & Spacing.svg and Ombre.svg */
     --luxia-button-height-md: 46px;
     --luxia-button-width-md: 170px;
-    --luxia-button-padding-y: 8px;
-    --luxia-button-padding-x: 24px;
+    --luxia-button-min-width-md: 170px;
+    --luxia-button-padding-y: 12px;
+    --luxia-button-padding-x: 20px;
     --luxia-button-gap: 8px;
     --luxia-button-border-width: 2px;
-    --luxia-button-radius: var(--luxia-radius-button);
+    --luxia-button-radius: 24px;
     --luxia-button-icon-size-sm: 30px;
     --luxia-button-icon-radius-sm: 6px;
     --luxia-button-chat-size: 48px;
@@ -225,19 +226,20 @@
 
 /* Batch 01 component starter styles */
 .luxia-button {
-    min-width: var(--luxia-button-width-md);
-    min-height: var(--luxia-button-height-md);
+    box-sizing: border-box;
+    display: flex;
+    min-width: var(--luxia-button-min-width-md);
     padding: var(--luxia-button-padding-y) var(--luxia-button-padding-x);
-    display: inline-flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     gap: var(--luxia-button-gap);
     border-radius: var(--luxia-button-radius);
-    border: var(--luxia-button-border-width) solid transparent;
+    border-width: var(--luxia-button-border-width);
+    border-style: solid;
     font-family: var(--luxia-font-family);
     font-size: var(--luxia-font-size-body-medium);
     font-weight: var(--luxia-font-weight-bold);
-    line-height: 1;
+    line-height: 1.375;
     cursor: pointer;
     text-decoration: none;
     white-space: nowrap;
@@ -300,7 +302,31 @@
     border-radius: var(--luxia-button-icon-radius-sm);
     border-color: var(--luxia-brand-primary);
     background: var(--luxia-surface-background);
+    color: var(--luxia-brand-primary);
     box-shadow: none;
+}
+
+.luxia-button--icon .button-icon,
+.luxia-button--chat .button-icon,
+.luxia-button--back .button-icon,
+.luxia-button--secondary-icon .button-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+.luxia-button--icon .button-icon svg,
+.luxia-button--chat .button-icon svg,
+.luxia-button--back .button-icon svg,
+.luxia-button--secondary-icon .button-icon svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .luxia-button--chat {
@@ -387,21 +413,29 @@
 
 .luxia-button:hover,
 .luxia-button.is-hover-preview {
-    box-shadow: var(--luxia-button-shadow-hover);
+    box-shadow: var(--luxia-shadow-md);
+    transform: translateY(-1px);
 }
 
 .luxia-button.is-active-preview {
+    box-shadow: var(--luxia-shadow-xs);
     transform: translateY(1px);
-    box-shadow: var(--luxia-button-shadow-default);
+}
+
+.luxia-button--secondary.is-active-preview,
+.luxia-button--secondary-icon.is-active-preview {
+    border-color: var(--luxia-brand-primary-dark);
+    color: var(--luxia-brand-primary-dark);
 }
 
 .luxia-button:disabled,
 .luxia-button[disabled],
 .luxia-button.is-disabled-preview {
     cursor: not-allowed;
-    opacity: 0.55;
+    opacity: 0.48;
     box-shadow: none;
     pointer-events: none;
+    transform: none;
 }
 
 .luxia-button--tertiary:hover,
@@ -412,6 +446,14 @@
 .luxia-button--tertiary-danger.is-hover-preview {
     text-decoration: underline;
     box-shadow: none;
+    transform: none;
+}
+
+.luxia-button--tertiary.is-active-preview,
+.luxia-button--back.is-active-preview,
+.luxia-button--tertiary-danger.is-active-preview {
+    opacity: 0.8;
+    transform: translateY(1px);
 }
 
 .luxia-button--primary:disabled,
@@ -474,24 +516,25 @@
     position: relative;
     display: inline-flex;
     align-items: center;
-    gap: var(--luxia-space-xs);
+    justify-content: center;
 }
 
 .icon-tooltip-demo .luxia-tooltip__bubble {
     position: absolute;
-    top: calc(100% + var(--luxia-space-xs));
-    left: 0;
+    left: 50%;
+    bottom: calc(100% + var(--luxia-space-xs));
     opacity: 0;
-    transform: translateY(4px);
+    transform: translateX(-50%) translateY(4px);
     pointer-events: none;
-    z-index: 2;
+    white-space: nowrap;
+    z-index: 10;
     transition: opacity 160ms ease, transform 160ms ease;
 }
 
 .icon-tooltip-demo:hover .luxia-tooltip__bubble,
-.icon-tooltip-demo.is-open .luxia-tooltip__bubble {
+.icon-tooltip-demo:focus-within .luxia-tooltip__bubble {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(-50%) translateY(0);
 }
 
 .luxia-toggle {
@@ -671,20 +714,29 @@
 .luxia-chat-bar {
     display: flex;
     align-items: center;
-    gap: var(--luxia-space-md);
-    border: 1px solid var(--luxia-purple-sl-10);
-    border-radius: var(--luxia-radius-full);
+    gap: var(--luxia-space-sm);
+    padding: var(--luxia-space-sm);
+    border: 1px solid var(--luxia-purple-sl-20);
+    border-radius: var(--luxia-radius-xl);
     background: var(--luxia-surface-background);
-    padding: var(--luxia-space-xs) var(--luxia-space-md);
-    box-shadow: var(--luxia-shadow-sm);
+    box-shadow: var(--luxia-shadow-xs);
 }
 
 .luxia-chat-input {
     flex: 1;
+    min-width: 0;
+    height: 46px;
+    padding: 0 var(--luxia-space-md);
     border: 0;
     outline: 0;
+    background: transparent;
+    color: var(--luxia-text-black);
     font-family: var(--luxia-font-family);
-    font-size: var(--luxia-font-size-body-small);
+    font-size: var(--luxia-font-size-body-medium);
+}
+
+.luxia-chat-bar .luxia-button {
+    flex: 0 0 auto;
 }
 
 /* Batch 02 component starter styles */

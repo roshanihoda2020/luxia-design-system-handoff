@@ -84,7 +84,7 @@ body {
 .preview-card {
     padding: var(--luxia-space-md);
     border: 1px solid var(--luxia-purple-sl-10);
-    border-radius: var(--luxia-radius-sm);
+    border-radius: var(--luxia-radius-card);
     background: var(--luxia-surface-background);
     box-shadow: var(--luxia-shadow-xs);
 }
@@ -92,11 +92,20 @@ body {
 .button-icon {
     display: inline-grid;
     place-items: center;
-    min-width: var(--luxia-space-sm);
-    font-size: var(--luxia-font-size-body-small);
-    font-weight: var(--luxia-font-weight-bold);
+    min-width: 16px;
+    min-height: 16px;
     line-height: 1;
     text-align: center;
+}
+
+.button-icon svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .component-matrix {
@@ -106,29 +115,31 @@ body {
 }
 
 .button-matrix {
-    gap: var(--luxia-space-lg);
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--luxia-space-md);
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     align-items: stretch;
 }
 
 .button-matrix .matrix-card {
-    gap: var(--luxia-space-md);
+    gap: var(--luxia-space-sm);
 }
 
 #buttons-breadcrumbs {
     background: var(--luxia-blue-t-10);
     border-radius: var(--luxia-radius-card);
-    padding: var(--luxia-space-xl);
+    padding: var(--luxia-space-lg);
 }
 
 #buttons-breadcrumbs .preview-card,
 #buttons-breadcrumbs .matrix-card {
-    padding: var(--luxia-space-lg);
+    padding: var(--luxia-space-md);
     border-radius: var(--luxia-radius-card);
     box-shadow: var(--luxia-shadow-xs);
 }
 
 #buttons-breadcrumbs .luxia-table {
+    width: 100%;
+    table-layout: fixed;
     background: var(--luxia-surface-background);
 }
 
@@ -136,12 +147,43 @@ body {
     border-radius: var(--luxia-radius-card);
 }
 
+#buttons-breadcrumbs .luxia-table th,
+#buttons-breadcrumbs .luxia-table td {
+    padding: var(--luxia-space-xs) var(--luxia-space-sm);
+    vertical-align: middle;
+}
+
+#buttons-breadcrumbs .luxia-table th:first-child,
+#buttons-breadcrumbs .luxia-table td:first-child {
+    width: 210px;
+    min-width: 210px;
+}
+
+#buttons-breadcrumbs .luxia-table td:not(:first-child) {
+    text-align: left;
+}
+
+#buttons-breadcrumbs .luxia-table .luxia-button--icon,
+#buttons-breadcrumbs .luxia-table .luxia-button--chat {
+    min-width: 30px;
+    width: 30px;
+}
+
+#buttons-breadcrumbs .luxia-table .luxia-button--chat {
+    min-width: 48px;
+    width: 48px;
+}
+
+#buttons-breadcrumbs .table-wrap {
+    overflow-x: hidden;
+}
+
 .matrix-card {
     display: grid;
     gap: var(--luxia-space-xs);
     padding: var(--luxia-space-md);
     border: 1px solid var(--luxia-purple-sl-10);
-    border-radius: var(--luxia-radius-sm);
+    border-radius: var(--luxia-radius-card);
     background: var(--luxia-surface-background);
 }
 
@@ -161,6 +203,33 @@ body {
 
 .button-matrix .matrix-card .luxia-button {
     justify-self: start;
+}
+
+#forms .preview-card,
+#cards-tiles .matrix-card,
+.popup-static {
+    border-radius: var(--luxia-radius-card);
+}
+
+#forms .luxia-choice {
+    width: 100%;
+    padding: var(--luxia-space-xs) var(--luxia-space-sm);
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-input);
+    background: var(--luxia-surface-subtle);
+}
+
+#forms .luxia-choice input {
+    margin: 0;
+}
+
+#forms .luxia-dropdown__menu div {
+    padding: var(--luxia-space-xs);
+    border-radius: var(--luxia-radius-input);
+}
+
+#forms .luxia-dropdown__menu div:hover {
+    background: var(--luxia-blue-t-10);
 }
 
 .foundation-list {
@@ -413,6 +482,26 @@ body {
     overflow: hidden;
 }
 
+.sidebar-section-grid {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: var(--luxia-space-lg);
+    align-items: start;
+}
+
+.sidebar-state-panel {
+    padding: var(--luxia-space-lg);
+    border: 1px solid var(--luxia-purple-sl-10);
+    border-radius: var(--luxia-radius-card);
+    background: var(--luxia-surface-background);
+}
+
+.sidebar-state-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--luxia-space-sm);
+}
+
 .sidebar-logo {
     margin-bottom: var(--luxia-space-md);
     padding: var(--luxia-space-sm) var(--luxia-space-md);
@@ -440,20 +529,53 @@ body {
     gap: var(--luxia-space-sm);
 }
 
-.luxia-tooltip {
-    padding: var(--luxia-space-xs) var(--luxia-space-sm);
-    border: 1px solid var(--luxia-brand-secondary-light);
-    border-radius: var(--luxia-radius-sm);
-    background: var(--luxia-blue-t-10);
-    color: var(--luxia-brand-primary-dark);
-    font-size: var(--luxia-font-size-label-caption);
+.chat-section-grid {
+    max-width: 920px;
+    display: grid;
+    gap: var(--luxia-space-md);
+}
+
+#tooltips .luxia-tooltip {
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.icon-tooltip-demo {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-tooltip-demo .luxia-tooltip__bubble {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + var(--luxia-space-xs));
+    transform: translateX(-50%) translateY(4px);
+    opacity: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    z-index: 10;
+    transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.icon-tooltip-demo:hover .luxia-tooltip__bubble,
+.icon-tooltip-demo:focus-within .luxia-tooltip__bubble {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
 }
 
 .table-wrap {
     overflow-x: auto;
     border: 1px solid var(--luxia-purple-sl-10);
-    border-radius: var(--luxia-radius-sm);
+    border-radius: var(--luxia-radius-card);
     background: var(--luxia-surface-background);
+}
+
+.luxia-table th,
+.luxia-table td {
+    padding: var(--luxia-space-sm);
 }
 
 .table-actions {
@@ -540,7 +662,29 @@ body {
 }
 
 .popup-static {
-    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    max-width: none;
+    padding: var(--luxia-space-lg);
+    overflow: hidden;
+}
+
+.popup-static .luxia-popup__body {
+    flex: 1;
+}
+
+.popup-static .luxia-popup__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--luxia-space-sm);
+    justify-content: flex-end;
+    padding-top: var(--luxia-space-md);
+    border-top: 1px solid var(--luxia-purple-sl-10);
+}
+
+.popup-static .luxia-popup__footer .luxia-button {
+    min-width: 150px;
 }
 
 .checklist {
@@ -580,6 +724,12 @@ body {
     }
 
     .luxia-table td:first-child {
-        min-width: 140px;
+        min-width: 170px;
+    }
+}
+
+@media (max-width: 900px) {
+    .sidebar-section-grid {
+        grid-template-columns: 1fr;
     }
 }

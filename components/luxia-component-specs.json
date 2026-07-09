@@ -1,7 +1,7 @@
 {
     "meta": {
         "name": "Luxia / Fancy Factory Component Specs",
-        "status": "Canonical merged component documentation",
+        "status": "Handoff-ready component documentation",
         "source_documents": [
             "Schede & Tile.pdf",
             "Toggle.pdf",
@@ -186,10 +186,18 @@
                 "Grids & Spacing.svg",
                 "Ombre.svg"
             ],
-            "note": "Button structure is matched from Fancy Factory screenshot. Final pixel-exact dimensions should be confirmed with Bottoni.svg / Figma Dev Mode.",
+            "note": "Button base is aligned to inspected values and must stay canonical across implementations.",
             "buttonRadius": "24px",
             "cardRadius": "16px",
             "primaryButtonGradient": "--luxia-gradient-primary-secondary",
+            "exactBase": {
+                "minWidth": 170,
+                "paddingY": 12,
+                "paddingX": 20,
+                "gap": 8,
+                "radius": 24,
+                "borderWidth": 2
+            },
             "buttonVariants": [
                 "primary",
                 "secondary",
@@ -205,11 +213,12 @@
             "variables": {
                 "luxia-button-height-md": "46px",
                 "luxia-button-width-md": "170px",
-                "luxia-button-padding-y": "8px",
-                "luxia-button-padding-x": "24px",
+                "luxia-button-min-width-md": "170px",
+                "luxia-button-padding-y": "12px",
+                "luxia-button-padding-x": "20px",
                 "luxia-button-gap": "8px",
                 "luxia-button-border-width": "2px",
-                "luxia-button-radius": "var(--luxia-radius-button)",
+                "luxia-button-radius": "24px",
                 "luxia-button-icon-size-sm": "30px",
                 "luxia-button-icon-radius-sm": "6px",
                 "luxia-button-chat-size": "48px",
@@ -262,12 +271,25 @@
                 "disabled",
                 "active"
             ],
-            "exactSvgMeasurements": {
-                "standardButton": "170x46, radius 23 visual / 24 token",
-                "standardInnerStroke": "2px",
-                "secondaryIcon": "183x46",
-                "smallIconButton": "30x30, radius 6",
-                "chatIconButton": "48x48, radius 24"
+            "exactBase": {
+                "minWidth": 170,
+                "paddingY": 12,
+                "paddingX": 20,
+                "gap": 8,
+                "radius": 24,
+                "borderWidth": 2
+            },
+            "iconSizes": {
+                "onlyIcon": {
+                    "width": 30,
+                    "height": 30,
+                    "radius": 6
+                },
+                "chatIcon": {
+                    "width": 48,
+                    "height": 48,
+                    "radius": 24
+                }
             },
             "rules": [
                 "Primary is used for the main action in a context, ideally once per screen/context.",
@@ -280,8 +302,8 @@
                 "states": [
                     "default",
                     "hover",
-                    "disabled",
-                    "active"
+                    "active",
+                    "disabled"
                 ],
                 "onlyIcon": {
                     "requiresTooltip": true,
@@ -291,6 +313,12 @@
                     "clickable": false,
                     "requiresReason": true
                 },
+                "rules": [
+                    "default: base visual state",
+                    "hover: stronger elevation and subtle lift",
+                    "active: pressed/engaged state with lower elevation",
+                    "disabled: not clickable, reduced emphasis, and must communicate reason"
+                ],
                 "breadcrumbs": {
                     "inactiveLabelClickable": true,
                     "activeLabelClickable": false,
@@ -540,18 +568,18 @@
             ]
         },
         "chat": {
-            "description": "Conversational AI interface components.",
+            "description": "Conversational VA interface components.",
             "parts": [
                 "constellationBar",
-                "virtualAssistantInfo",
+                "virtualVaInfo",
                 "chatInputBar",
                 "chatResponseTypeDropdown"
             ],
             "rules": [
-                "The active AI context must always be visible.",
-                "The user must know which constellation and virtual assistant are active.",
-                "Response type selection guides AI output and must match data source context.",
-                "Always show a loading indicator while AI processes a response."
+                "The active VA context must always be visible.",
+                "The user must know which constellation and VA are active.",
+                "Response type selection guides output and must match data source context.",
+                "Always show a loading indicator while VA processes a response."
             ],
             "responseTypes": {
                 "pdfCsv": [
@@ -624,7 +652,7 @@
                 "Galaxy creation",
                 "Constellation creation",
                 "Data source creation",
-                "Virtual assistant creation"
+                "Virtual VA creation"
             ],
             "states": [
                 "completed",
@@ -718,7 +746,7 @@
                     "Default message"
                 ],
                 "galaxyTabs": [
-                    "Virtual assistant",
+                    "Virtual analyst",
                     "Costellazioni",
                     "Chat"
                 ],
