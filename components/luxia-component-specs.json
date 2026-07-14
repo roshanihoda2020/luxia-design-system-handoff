@@ -37,8 +37,10 @@
             "note": "These gradients were extracted from official Colori.svg.",
             "tokens": {
                 "luxia-gradient-black-primary": "linear-gradient(90deg, #000000 0%, #30214E 100%)",
-                "luxia-gradient-primary-secondary": "linear-gradient(84.18deg, #30214E 38.5047%, #8F63EB 96.6756%)",
-                "luxia-gradient-secondary-tertiary": "linear-gradient(90deg, #8F63EB 0%, #96DBFB 100%)"
+                "luxia-gradient-button": "linear-gradient(87.081deg, #30214E 45.623%, #8E63EB 112.38%)",
+                "luxia-gradient-primary-secondary": "linear-gradient(84.18deg, #30214E 38.5%, #8E63EB 96.68%)",
+                "luxia-gradient-navigation": "linear-gradient(180deg, #1C1336 0%, #110B24 45%, #080512 100%)",
+                "luxia-gradient-secondary-tertiary": "linear-gradient(90deg, #8E63EB 0%, #96DBFB 100%)"
             }
         },
         "typography": {
@@ -156,11 +158,11 @@
             "source": "Ombre.svg",
             "note": "X/Y/blur/opacity are extracted from Ombre.svg with Luxia primary shadow color.",
             "tokens": {
-                "luxia-shadow-xs": "0 1px 2px rgba(48, 33, 78, 0.05)",
-                "luxia-shadow-sm": "0 2px 8px rgba(48, 33, 78, 0.08)",
-                "luxia-shadow-md": "0 4px 16px rgba(48, 33, 78, 0.10)",
-                "luxia-shadow-lg": "0 8px 24px rgba(48, 33, 78, 0.12)",
-                "luxia-shadow-xl": "0 16px 48px rgba(48, 33, 78, 0.16)"
+                "luxia-shadow-xs": "0 1px 2px rgba(0, 0, 0, 0.05)",
+                "luxia-shadow-sm": "0 2px 8px rgba(0, 0, 0, 0.08)",
+                "luxia-shadow-md": "0 4px 16px rgba(0, 0, 0, 0.10)",
+                "luxia-shadow-lg": "0 8px 24px rgba(0, 0, 0, 0.12)",
+                "luxia-shadow-xl": "0 16px 48px rgba(0, 0, 0, 0.16)"
             },
             "semanticUsage": {
                 "shadow/xs": "Bordi sottili, input, card piatte",
@@ -233,7 +235,7 @@
                 "Use only Luxia shadow variables for elevation.",
                 "Primary uses --luxia-gradient-primary-secondary as filled background.",
                 "Secondary is an outline button with purple border.",
-                "Success/active uses #05AA3E and alert uses #F75050.",
+                "Success/active uses #05AA3F and alert uses #F75050.",
                 "Tertiary and tertiary alert are text/underline actions.",
                 "Hover/elevated can use SM/MD elevation depending on variant.",
                 "Active preview uses XS elevation and translateY(1px).",
@@ -244,6 +246,97 @@
         "components": "components/luxia-component-specs.json",
         "documentation": "docs/luxia-design-system-handoff.md",
         "figma": "Figma source file and Dev Mode for exact component measurements and prototype behavior"
+    },
+    "tokenArchitecture": {
+        "canonicalEntryPoint": "tokens/luxia-design-system.css",
+        "layers": {
+            "primitives": [
+                "colors",
+                "spacing",
+                "radius",
+                "shadows",
+                "zIndex"
+            ],
+            "semantic": [
+                "background",
+                "text",
+                "border",
+                "action",
+                "feedback",
+                "interactionStates",
+                "typographyRoles"
+            ],
+            "component": [
+                "button",
+                "input",
+                "menu",
+                "dialog",
+                "drawer",
+                "table"
+            ]
+        }
+    },
+    "typographyRoles": [
+        "display",
+        "heading-xl",
+        "heading-lg",
+        "heading-md",
+        "heading-sm",
+        "body-lg",
+        "body-md",
+        "body-sm",
+        "label-md",
+        "label-sm",
+        "caption",
+        "overline",
+        "button-md",
+        "button-sm",
+        "breadcrumb"
+    ],
+    "atomicDesignHierarchy": {
+        "atoms": [
+            "Button",
+            "IconButton",
+            "Input",
+            "Textarea",
+            "Switch",
+            "Checkbox",
+            "Badge",
+            "Divider",
+            "Tooltip",
+            "Icon",
+            "Label",
+            "HelperText",
+            "Spinner"
+        ],
+        "molecules": [
+            "SearchField",
+            "FormField",
+            "ActionMenu",
+            "MenuItem",
+            "CountBadge",
+            "StatusBadge",
+            "TableRowAction",
+            "DialogHeader",
+            "DialogFooter",
+            "UnsavedChangesPrompt",
+            "EmptyState",
+            "Pagination",
+            "SidebarSectionHeader",
+            "CompactResourceRow"
+        ],
+        "organisms": [
+            "KnowledgeBaseCompact",
+            "KnowledgeBaseManager",
+            "KnowledgeEntryDialog",
+            "AutoGenerateKnowledgeDialog",
+            "ActiveDataTablesCompact",
+            "ActiveDataTablesManager",
+            "AddDataTablesPanel",
+            "TablePreviewDrawer",
+            "EditTableDetailsDialog",
+            "ConfigureColumnsDialog"
+        ]
     },
     "components": {
         "buttons": {
@@ -325,7 +418,7 @@
                     "activeUsesAriaCurrent": true
                 }
             },
-            "colorConflictTodo": "Note e documentazione says #5E77EB, but official Colori and Buttons.svg use #30214E / #8F63EB. Do not switch without confirmation."
+            "colorConflictTodo": "Note e documentazione says #5E77EB, but official Colori and Buttons.svg use #30214E / #8E63EB. Do not switch without confirmation."
         },
         "breadcrumbs": {
             "description": "Hierarchical path indicator for current page.",

@@ -2,107 +2,206 @@
 
 ## Purpose
 
-This document defines the implementation baseline for the Luxia design system handoff.
+This document defines the Luxia V2 implementation baseline used by both design and development.
 
-Use these files as canonical references:
+Canonical implementation files:
 - tokens/luxia-design-system.css
+- tokens/luxia-official-foundations.json
 - components/luxia-component-specs.json
 - developer-starter/LuxiaComponents.tsx
 
-The preview in preview/index.html is a visual QA board for implementation checks.
+The preview in preview/index.html is a visual QA board, not the canonical source.
 
-## Foundations
+## Token Architecture
 
-The canonical foundation layer includes:
-- Color tokens and gradients
-- Typography scale and weights
-- Spacing scale
-- Radius scale
-- Layout grid values
-- Shadow scale and elevation rules
+The token model is structured in one canonical entry point (tokens/luxia-design-system.css) with layered naming:
 
-Key button foundation values (from inspect-aligned tokens):
-- min-width: 170px
-- padding: 12px 20px
-- gap: 8px
-- border width: 2px
-- radius: 24px
+1. Primitive tokens
+- colors
+- spacing
+- radius
+- shadows
+- z-index
 
-## Button Rules
+2. Semantic tokens
+- background/surface
+- text
+- border
+- feedback
+- interaction states
+- typography roles
 
-Button base structure:
-- display: flex
-- min-width: 170px
-- padding: 12px 20px
-- justify-content: center
-- align-items: center
-- gap: 8px
-- border-radius: 24px
-- border: 2px solid
-- box-sizing: border-box
+3. Component tokens
+- button
+- input
+- menu
+- dialog
+- drawer
+- table
 
-Variants:
-- Primary: gradient fill, white text, transparent border, soft elevation
-- Secondary: white background, purple text, 2px purple border
-- Tertiary: text action, transparent, no border, no shadow, auto width
-- Only icon: 30x30, radius 6, white background, purple border, purple icon
-- Chat/microphone: 48x48, radius 24, gradient background, white icon
-- Success: #05AA3E
-- Danger: #F75050
-- Back: text/icon navigation style, no pill background
-- Secondary icon: standard pill with icon and standard width behavior
-- Tertiary danger: destructive text action
+Legacy aliases are retained where needed for backward compatibility.
 
-## Interaction Rules
+## Canonical Luxia V2 Foundations
 
-Default, hover, active, and disabled states must be represented for button variants.
+Approved values are implemented exactly:
 
-Interaction constraints:
-- Disabled is not clickable and must include a reason in UX copy.
-- Only icon actions require tooltip support and an aria-label.
-- Hover and active previews use existing class conventions in CSS.
+- Primary: #30214E
+- Primary dark: #281B41
+- Secondary: #8E63EB
+- Tertiary: #96DBFB
+- Purple 60: #7652C4
+- Success: #05AA3F
+- Error: #F75050
 
-Button state guidance:
-- Default: baseline component style.
-- Hover: stronger elevation and subtle lift.
-- Active: pressed state with lower elevation and slight downward movement.
-- Disabled: pale opacity, no shadow, not clickable.
+Gradients:
+- Button: linear-gradient(87.081deg, #30214E 45.623%, #8E63EB 112.38%)
+- Primary: linear-gradient(84.18deg, #30214E 38.5%, #8E63EB 96.68%)
+- Navigation: linear-gradient(180deg, #1C1336 0%, #110B24 45%, #080512 100%)
+- Secondary to tertiary: linear-gradient(90deg, #8E63EB 0%, #96DBFB 100%)
 
-## Breadcrumb Rules
+Shadows:
+- xs: 0 1px 2px rgba(0, 0, 0, 0.05)
+- sm: 0 2px 8px rgba(0, 0, 0, 0.08)
+- md: 0 4px 16px rgba(0, 0, 0, 0.10)
+- lg: 0 8px 24px rgba(0, 0, 0, 0.12)
+- xl: 0 16px 48px rgba(0, 0, 0, 0.16)
 
-Breadcrumb behavior:
-- Inactive breadcrumb labels are clickable links.
-- Active breadcrumb label is not clickable.
-- Active breadcrumb uses aria-current="page".
+Interaction state colors:
+- hover
+- secondary04
+- secondary08
+- error06
+- error07
+- menuHover
 
-## React Handoff File
+## Typography
 
-The handoff starter in developer-starter/LuxiaComponents.tsx includes:
-- Reusable LuxiaButton component
-- Variant and state mapping to canonical CSS classes
-- Inline SVG icon exports for common button patterns
-- Usage examples for primary, secondary, tertiary, icon, chat, success, danger, back, and secondary icon
+Typeface: Nunito.
 
-Implementation guidance:
-- Reuse CSS classes from tokens/luxia-design-system.css.
-- Avoid inline styling on button components.
-- Keep the React starter aligned with token and class names from the CSS source.
+Semantic role classes are available to avoid repeated hardcoded typography:
+- display
+- heading-xl
+- heading-lg
+- heading-md
+- body-lg
+- body-md
+- body-sm
+- label-md
+- label-sm
+- caption
+- overline
+- button-md
+- button-sm
+- breadcrumb
 
-## Implementation Note: Primary Color Conflict
+## Component Coverage
 
-One source page references #5E77EB, while official foundations and core button styling use #30214E with #8F63EB gradients.
+### Buttons
 
-Treat this as an implementation note for confirmation with source design files.
-Do not change canonical primary tokens without confirmed source alignment.
+Implemented variants:
+- primary
+- secondary
+- outline
+- ghost
+- destructive
+- link/text
+- icon-only
+- toolbar
+- compact
+- pill
+
+Implemented states:
+- default
+- hover
+- pressed
+- focus-visible
+- disabled
+- loading
+- selected
+
+Rules:
+- Base outlined baseline keeps min-width 170px, 12px 20px padding, gap 8px, radius 24px, border 2px.
+- Do not apply min-width 170px to compact, toolbar, table-action, or icon-only buttons.
+
+### Inputs and Forms
+
+Shared classes support:
+- text input
+- textarea
+- search/select trigger styles
+- label
+- helper text
+- validation message
+- read-only
+- disabled
+
+States:
+- default
+- hover
+- focus
+- filled
+- error
+- disabled
+- read-only
+
+### Menus and Overlays
+
+Shared menu pattern classes are available for:
+- action menu
+- overflow menu
+- context menu
+- select/dropdown menu
+- destructive menu item
+- divider
+
+Overlay primitives include:
+- dialog
+- manager dialog
+- popup
+- drawer / preview drawer
+- overlay z-index hierarchy
+
+Tooltip pattern is standardized for placement, width, typography, and z-index.
+
+### Badges and Tables
+
+Badges include semantic variants for:
+- selected/status/type
+- success
+- error
+- warning
+- information
+- inactive
+
+Tables support shared visual states:
+- hover row
+- selected row
+- invalid row
+- truncation helper
+
+## Accessibility Behavior
+
+Design-system classes support:
+- focus-visible styles
+- icon-only action labeling requirements
+- readable disabled states
+- semantic destructive styling
+- keyboard focus visibility across buttons, links, inputs, textareas, selects, and menu items
+
+## Interaction Guidance
+
+Menu and overlay behavior should follow shared patterns:
+- open via real interactive trigger
+- close on outside click and Escape
+- close menu before opening next overlay
+- keep overlay layering within design-system z-index tokens
 
 ## Verification Checklist
 
-Keep this checklist in documentation, not in the visible preview board.
-
-- CSS source loaded correctly from tokens/luxia-design-system.css.
-- Colors and gradients match canonical tokens.
-- Typography, spacing, radius, grid, and shadow foundations are represented.
-- Button variants and states are represented.
-- Breadcrumb interaction rules are represented.
-- Components use canonical Luxia classes.
-- No legacy CSS import is used.
+- Canonical token values match approved Luxia V2 values.
+- Typography uses Nunito and semantic role tokens.
+- Button variants/states are implemented with shared classes.
+- Form and menu classes are reusable, not feature-local one-offs.
+- Dialog/drawer/menu styling uses tokenized z-index hierarchy.
+- Badge/table states rely on semantic tokens.
+- No unrelated product pages were modified.
